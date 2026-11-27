@@ -1,0 +1,13 @@
+{
+  "images_per_row": 2,
+  "render_dpi": 130,
+  "ocr_dpi": 220,
+  "clip_model": "openai/clip-vit-base-patch16",
+  "ocr_languages": ["ar", "en"],
+  "ocr_text_on_scanned_pages": true,
+  "ocr_text_inside_photos": true,
+  "image_min_confidence": 0.45,
+  "image_only_min_confidence": 0.8,
+  "default_category": "medical",
+  "text_min_score": 1.0
+}

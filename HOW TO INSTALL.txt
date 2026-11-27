@@ -1,0 +1,27 @@
+PDF Row Classifier - installation on a new computer
+===================================================
+
+1. Extract (unzip) this whole folder somewhere permanent, for example:
+      C:\Users\<name>\Documents\PDF Classifier
+   (Right-click the zip > "Extract All...". Do not run it from inside the zip.)
+
+2. Make sure the computer is connected to the internet.
+
+3. Double-click  install.bat
+   - If Windows shows "Windows protected your PC", click "More info" > "Run anyway".
+   - It downloads about 2 GB and takes 10-30 minutes. Leave the window open until it
+     says  SETUP COMPLETE.
+
+4. Double-click the new  "PDF Classifier"  icon on the Desktop.
+   The app opens in its own window. Close the window when you are done -
+   that stops everything and frees the computer's memory.
+   ("Start in browser (backup).bat" opens the same app in a web browser instead.)
+
+Settings you may change (open with Notepad, then restart the app):
+   config.json    - images_per_row, default_category
+   keywords.json  - keywords for Medical / Sports / Cleaning
+
+After installation the app works without internet. Nothing is uploaded anywhere -
+all processing happens on this computer.
+
+If something goes wrong, send the file  install_log.txt  from this folder.

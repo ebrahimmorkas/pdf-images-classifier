@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Row Classifier</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1f2328; --muted:#6b7280; --line:#e5e3dd;
+          --med:#1d6fd6; --spo:#1e9e5a; --cle:#b7791f; --unk:#8b8b8b; --warn:#c2410c; --edit:#7c3aed; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 24px 8px; }
+  h1 { margin:0; font-size:22px; }
+  .sub { color:var(--muted); margin-top:4px; }
+  .panel { margin:12px 24px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; display:flex; flex-wrap:wrap; gap:16px; align-items:end; }
+  label.f { display:flex; flex-direction:column; gap:4px; font-size:12px; color:var(--muted); }
+  input[type=number] { width:90px; padding:7px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+  input[type=file] { font-size:14px; }
+  button { background:var(--ink); color:#fff; border:0; border-radius:8px; padding:9px 18px; font-size:14px; cursor:pointer; }
+  button:disabled { opacity:.4; cursor:default; }
+  button.excel { background:#107c41; }
+  #status { margin:4px 24px; color:var(--muted); min-height:20px; }
+  #bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 24px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; border-bottom:1px solid var(--line); }
+  #bar .spacer { flex:1; }
+  .chip { padding:3px 10px; border-radius:999px; color:#fff; font-weight:600; font-size:12px; white-space:nowrap; }
+  .medical { background:var(--med); } .sports { background:var(--spo); } .cleaning { background:var(--cle); } .none { background:var(--unk); }
+  #rows { margin:12px 24px 40px; display:flex; flex-direction:column; gap:12px; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; display:grid; grid-template-columns: 150px 1fr; gap:14px; }
+  .row.excluded { opacity:.45; }
+  .rowhead { display:flex; flex-direction:column; gap:6px; align-items:flex-start; }
+  .rowhead .n { font-size:20px; font-weight:700; }
+  .rowhead .p { color:var(--muted); font-size:12px; }
+  .place { width:100%; max-width:420px; font-size:16px; font-weight:600; padding:6px 10px; border:1px solid var(--line); border-radius:8px; }
+  .place.check { border-color:var(--warn); background:#fff7ed; }
+  .jm { font-size:12px; color:var(--muted); margin:4px 0 10px; display:flex; flex-direction:column; gap:3px; }
+  .jm .ar { direction:rtl; display:inline-block; font-size:14px; color:#333; }
+  .jm .ok { color:var(--spo); font-weight:600; }
+  .jm .chk { color:var(--warn); font-weight:600; }
+  .alt { background:none; color:var(--edit); border:1px solid var(--line); padding:1px 8px; border-radius:999px; font-size:11px; margin:0 3px 0 0; }
+  .place:focus, select:focus { outline:2px solid var(--edit); }
+  .imgs { display:flex; flex-wrap:wrap; gap:12px; }
+  .img { width:240px; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .img img { width:100%; height:150px; object-fit:cover; display:block; background:#eee; }
+  .img .b { padding:8px; display:flex; flex-direction:column; gap:5px; font-size:12px; }
+  select { padding:5px 8px; border-radius:8px; border:1px solid var(--line); font-size:13px; font-weight:600; }
+  select.medical, select.sports, select.cleaning { color:#fff; border-color:transparent; }
+  .edited { color:var(--edit); font-weight:600; font-size:11px; }
+  .reason { color:var(--muted); }
+  .corrected { color:var(--warn); font-weight:600; }
+  .strong { color:var(--ink); font-weight:600; }
+  .probs { color:var(--muted); font-size:11px; }
+  .text { margin-top:10px; padding:10px; background:#faf9f6; border-radius:8px; font-size:13px; }
+  .text .ar { direction:rtl; text-align:right; white-space:pre-wrap; color:#333; max-height:90px; overflow:auto; }
+  .kw { font-weight:600; }
+  .warn { color:var(--warn); font-size:12px; }
+  .inc { font-size:12px; color:var(--muted); display:flex; gap:6px; align-items:center; cursor:pointer; }
+  @media (max-width:600px){ .row{ grid-template-columns:1fr; } .img{ width:100%; } }
+</style>
+</head>
+<body>
+<header style="display:flex;gap:14px;align-items:center">
+  <img src="/logo.png" alt="Umoor al-Sehhat" style="height:64px;width:auto" onerror="this.remove()">
+  <div>
+    <h1>PDF Row Classifier</h1>
+    <div class="sub">Medical (Tibb / طب) · Sports (Riyadat / رياضة) · Cleaning (Nazafat / نظافة) — processed one row at a time</div>
+  </div>
+</header>
+
+<form class="panel" id="form">
+  <label class="f">PDF file <input type="file" id="file" accept="application/pdf" required></label>
+  <label class="f">Images per row <input type="number" id="n" min="1" max="10" value="2"></label>
+  <button id="go" type="submit">Upload &amp; classify</button>
+</form>
+<div id="status"></div>
+<div id="bar" hidden>
+  <span id="summary" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"></span>
+  <span class="spacer"></span>
+  <span id="editcount" class="edited"></span>
+  <button id="excel" class="excel" type="button" disabled>Generate Excel</button>
+</div>
+<div id="rows"></div>
+<datalist id="jamaat-list"></datalist>
+
+<script>
+const CATS = ["medical", "sports", "cleaning"];
+const NAMES = { medical:["Medical","Tibb"], sports:["Sports","Riyadat"], cleaning:["Cleaning","Nazafat"] };
+const label = c => c ? `${NAMES[c][0]} (${NAMES[c][1]})` : "Uncertain";
+const chip  = c => `<span class="chip ${c || 'none'}">${label(c)}</span>`;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+
+// state: one entry per row, holding the result and the user's edits
+let rows = [], pdfName = "", finished = false, currentJob = null;
+const JAMIAT_OF = {};      // English Jamaat name (upper case) -> Jamiat, from the official list
+
+fetch("/api/config").then(r => r.json()).then(c => {
+  document.getElementById("n").value = c.images_per_row;
+  for (const j of c.jamaats || []) JAMIAT_OF[j.jamaat.toUpperCase()] = j.jamiat;
+  document.getElementById("jamaat-list").innerHTML =
+    (c.jamaats || []).map(j => `<option value="${esc(j.jamaat)}">${esc(j.jamiat)}</option>`).join("");
+});
+const inList = name => Object.prototype.hasOwnProperty.call(JAMIAT_OF, (name || "").trim().toUpperCase());
+// a row's name needs a look when the automatic match was not certain and the user has not changed it
+const needsCheck = r => !inList(r.jamaat) || (!r.match.sure && r.jamaat === r.orig.jamaat);
+
+function rowCats(r) { return [...new Set(r.images.map(im => im.choice).filter(Boolean))].sort(); }
+function rowEdited(r) { return r.jamaat !== r.orig.jamaat || r.images.some(im => im.choice !== im.final) || !r.include; }
+
+function refreshBar() {
+  const counts = {};
+  for (const r of rows) if (r.include) for (const im of r.images) counts[im.choice] = (counts[im.choice] || 0) + 1;
+  document.getElementById("summary").innerHTML = rows.length ?
+    '<span style="color:var(--muted)">Images:</span> ' +
+    Object.entries(counts).map(([c,n]) => `${chip(c === "null" || c === "undefined" ? null : c)} <b>${n}</b>`).join(" ") : "";
+  const edited = rows.filter(rowEdited).length;
+  const toCheck = rows.filter(r => r.include && needsCheck(r)).length;
+  document.getElementById("editcount").innerHTML = [
+    toCheck ? `<span style="color:var(--warn)">⚠ ${toCheck} Jamaat name(s) to check</span>` : "",
+    edited ? `${edited} row(s) edited by you` : ""].filter(Boolean).join(" · ");
+  document.getElementById("excel").disabled = !rows.length || !finished;
+  document.getElementById("bar").hidden = !rows.length;
+}
+
+function refreshRowHead(r) {
+  const cats = rowCats(r);
+  r.el.querySelector(".rowchips").innerHTML =
+    (cats.length > 1 ? '<div class="p"><b>Mixed</b></div>' : "") + (cats.length ? cats.map(chip).join(" ") : chip(null));
+  r.el.querySelector(".rowedit").textContent = rowEdited(r) ? "✎ edited" : "";
+  r.el.classList.toggle("excluded", !r.include);
+  refreshJamaat(r);
+}
+
+function refreshJamaat(r) {
+  const box = r.el.querySelector(".place"), info = r.el.querySelector(".jmstate");
+  const name = r.jamaat.trim(), check = needsCheck(r);
+  box.classList.toggle("check", check);
+  let msg;
+  if (!name) msg = `<span class="chk">⚠ No Jamaat found for this title – please choose one from the list</span>`;
+  else if (!inList(name)) msg = `<span class="chk">⚠ "${esc(name)}" is not in the Jamaat list – Jamiat will be left empty</span>`;
+  else if (check) msg = `<span class="chk">⚠ Best guess (${Math.round(r.match.score * 100)}% match) – please check</span> · Jamiat: <b>${esc(JAMIAT_OF[name.toUpperCase()])}</b>`;
+  else msg = `<span class="ok">✓ ${r.jamaat === r.orig.jamaat ? "Matched" : "Chosen"}</span> · Jamiat: <b>${esc(JAMIAT_OF[name.toUpperCase()])}</b>`;
+  info.innerHTML = msg;
+}
+
+function renderRow(ev) {
+  const match = ev.jamaat || { jamaat: "", score: 0, sure: false, alternatives: [] };
+  const r = { ...ev, match, orig: { jamaat: match.jamaat }, jamaat: match.jamaat, include: true };
+  r.images.forEach(im => im.choice = im.final);
+  const idx = rows.push(r) - 1;
+
+  const imgs = r.images.map((im, j) => {
+    const photoKw = Object.entries(im.photo_text_matches).map(([c,m]) => `${NAMES[c][0]}: ${m.join(", ")}`).join("; ");
+    const opts = (im.final ? "" : `<option value="">Uncertain – choose…</option>`) +
+      CATS.map(c => `<option value="${c}" ${c === im.final ? "selected" : ""}>${label(c)}</option>`).join("");
+    return `<div class="img"><img src="${im.thumb}" alt="row ${r.row} image ${im.index}">
+      <div class="b">
+        <select data-img="${j}" class="${im.final || ''}" title="Change if the result is wrong">${opts}</select>
+        <span class="edited imgedit"></span>
+        <div class="${im.how === 'corrected' ? 'corrected' : im.how === 'tag' ? 'strong' : 'reason'}">${esc(im.reason)}</div>
+        ${photoKw ? `<div class="probs">Text in photo: <span class="kw">${esc(photoKw)}</span></div>` : ""}
+      </div></div>`;
+  }).join("");
+  const kws = Object.entries(r.text_matches).map(([c,m]) => `${NAMES[c][0]}: <span class="kw">${esc(m.join(", "))}</span>`).join(" · ") || "<i>no keywords found</i>";
+
+  const el = document.createElement("div");
+  el.className = "row";
+  el.innerHTML = `<div class="rowhead"><div class="n">Row ${r.row}</div><div class="p">Page ${r.page}</div>
+      <div class="rowchips"></div><span class="edited rowedit"></span>
+      <div class="reason" style="font-size:12px">${esc(r.final_reason)}</div>
+      <label class="inc"><input type="checkbox" class="include" checked> Include in Excel</label></div>
+    <div>
+      <input class="place" list="jamaat-list" value="${esc(r.jamaat)}" placeholder="Jamaat name – type to search the list" title="Jamaat (English) – type to search, or pick from the list">
+      <div class="jm">
+        <div class="jmstate"></div>
+        <div>Title in the PDF: <span class="ar">${esc(r.place) || "<i>(not readable)</i>"}</span></div>
+        ${(match.sure ? [] : [match.jamaat, ...match.alternatives]).filter(Boolean).length ?
+          `<div>Possible: ${[match.jamaat, ...match.alternatives].filter(Boolean).slice(0, 5).map(a =>
+            `<button type="button" class="alt" data-name="${esc(a)}">${esc(a)}</button>`).join("")}</div>` : ""}
+      </div>
+      <div class="imgs">${imgs}</div>
+      <div class="text"><div>Keywords found: ${kws}</div>
+        <div class="ar">${esc(r.text)}</div></div>
+      ${r.warnings.map(w => `<div class="warn">⚠ ${esc(w)}</div>`).join("")}</div>`;
+  r.el = el;
+
+  el.querySelector(".place").addEventListener("input", e => { r.jamaat = e.target.value; refreshRowHead(r); refreshBar(); });
+  el.querySelectorAll(".alt").forEach(b => b.addEventListener("click", () => {
+    r.jamaat = b.dataset.name; el.querySelector(".place").value = r.jamaat;
+    r.match = { ...r.match, sure: true };          // the user picked it - no longer a guess
+    refreshRowHead(r); refreshBar();
+  }));
+  el.querySelector(".include").addEventListener("change", e => { r.include = e.target.checked; refreshRowHead(r); refreshBar(); });
+  el.querySelectorAll("select").forEach(sel => sel.addEventListener("change", e => {
+    const im = r.images[+sel.dataset.img];
+    im.choice = sel.value || null;
+    sel.className = sel.value;
+    sel.parentElement.querySelector(".imgedit").textContent =
+      im.choice !== im.final ? `✎ changed (was ${label(im.final)})` : "";
+    refreshRowHead(r); refreshBar();
+  }));
+  document.getElementById("rows").appendChild(el);
+  refreshRowHead(r); refreshBar();
+}
+
+document.getElementById("excel").addEventListener("click", async () => {
+  const btn = document.getElementById("excel"), status = document.getElementById("status");
+  const payload = { filename: pdfName,
+    rows: rows.filter(r => r.include).map(r => ({ jamaat: r.jamaat.trim(), categories: rowCats(r) })) };
+  btn.disabled = true; status.textContent = "Generating Excel…";
+  // desktop window: native "Save As" dialog
+  if (window.pywebview && window.pywebview.api && window.pywebview.api.save_excel) {
+    try {
+      const res = await window.pywebview.api.save_excel(payload);
+      status.textContent = res.saved ? `Excel saved: ${res.saved}` : "Saving cancelled.";
+    } catch (err) { status.textContent = "Excel error: " + err; }
+    btn.disabled = false;
+    return;
+  }
+  try {
+    const resp = await fetch("/api/excel", { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(payload) });
+    if (!resp.ok) throw new Error(await resp.text());
+    const blob = await resp.blob();
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = pdfName.replace(/\.pdf$/i, "") + " - results.xlsx";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    status.textContent = `Excel downloaded: ${a.download} (check your Downloads folder).`;
+  } catch (err) { status.textContent = "Excel error: " + err; }
+  btn.disabled = false;
+});
+
+document.getElementById("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = document.getElementById("file").files[0];
+  if (!f) return;
+  const status = document.getElementById("status"), go = document.getElementById("go");
+  rows = []; finished = false; pdfName = f.name;
+  document.getElementById("rows").innerHTML = ""; refreshBar();
+  go.disabled = true; status.textContent = "Uploading…";
+  const fd = new FormData(); fd.append("file", f); fd.append("images_per_row", document.getElementById("n").value);
+  if (currentJob) currentJob.abort();          // stop any previous job so its resources are released
+  const myJob = currentJob = new AbortController();
+  try {
+    const resp = await fetch("/api/classify", { method:"POST", body:fd, signal: myJob.signal });
+    const reader = resp.body.getReader(), dec = new TextDecoder();
+    let buf = "", pages = 0;
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream:true });
+      let i;
+      while ((i = buf.indexOf("\n")) >= 0) {
+        const line = buf.slice(0, i); buf = buf.slice(i + 1);
+        if (!line.trim()) continue;
+        const ev = JSON.parse(line);
+        if (ev.type === "status") status.textContent = ev.message;
+        else if (ev.type === "start") { pages = ev.pages; status.textContent = `PDF has ${pages} pages…`; }
+        else if (ev.type === "page") status.textContent = `Page ${ev.page}/${pages}: ${ev.rows} rows found…`;
+        else if (ev.type === "row") renderRow(ev);
+        else if (ev.type === "done") { finished = true; status.textContent = `Done – ${ev.rows} rows classified. Check/edit the results below, then click "Generate Excel".`; }
+        else if (ev.type === "error") status.textContent = "Error: " + ev.message;
+      }
+    }
+  } catch (err) { if (err.name !== "AbortError") status.textContent = "Error: " + err; }
+  if (currentJob !== myJob) return;            // a newer upload has taken over
+  finished = true;
+  go.disabled = false; refreshBar();
+  status.textContent += "  (Computer resources released.)";
+});
+</script>
+</body>
+</html>

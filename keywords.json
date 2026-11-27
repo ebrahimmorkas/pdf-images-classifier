@@ -1,0 +1,38 @@
+{
+  "_help": "Keywords per category. Weight 3 = very strong evidence, 2 = strong, 1 = weak hint. English is matched case-insensitively as whole words/phrases. Arabic-script keywords are matched after normalisation (diacritics removed, letter variants unified) as substrings. Add new words here any time - no code change needed; restart the server.",
+  "categories": {
+    "medical": {
+      "english": "Medical",
+      "arabic": "Tibb",
+      "arabic_script": "طب",
+      "tag_words": ["الطب", "طبي", "Medical"],
+      "keywords": {
+        "3": ["medical", "medical fitness", "medical test", "medical tests", "health check", "health checkup", "health check-up", "health camp", "medical camp", "vaccination", "vaccintion", "vaccine", "influenza", "bmi", "rbs", "blood pressure", "bp", "blood test", "blood sugar", "sugar test", "diabetes", "screening", "physiotherapy", "physio", "dental", "eye check", "eye checkup", "eye check up", "eye camp", "optometry", "cataract", "doctor", "doctors", "consultation", "consultations", "clinic", "hospital", "cpr", "first aid", "mental health", "cancer", "mammography", "polio", "deworming", "malnutrition", "paediatric", "pediatric", "orthopedic", "orthopaedic", "cardiac", "pulmonary", "bone density", "dementia", "blood donation", "ecg", "medicine", "medicines", "nurse", "patient", "patients", "hemoglobin", "thyroid", "cholesterol", "multi-specialty", "multi specialty", "sehhat", "محرمات", "حمرمات", "واذا مرضت فهو يشفين", "مرضت", "يشفين", "محل الشفاء", "حمل الشفاء", "mahal us shifa", "mahal-us-shifa", "mahalusshifa", "mahal al shifa", "mahal ul shifa", "shifa", "الطب", "طبي", "الشفاء", "دواء", "داكتر", "داكٹر", "ڈاكٹر", "ڈاکٹر", "دٌاكر", "علاج", "مريض", "ويكسين", "ٹيكه", "ٹيكو", "تپاس", "معاينة", "مستشفى", "هاسپٹل", "هاسثثٹل"],
+        "2": ["check up", "checkup", "check-up", "test", "tests", "testing", "health", "diet", "counseling", "counselling", "assessment", "awareness", "drops", "kits", "emergency", "breast", "child", "body"],
+        "1": ["camp", "session", "talk", "webinar"]
+      }
+    },
+    "sports": {
+      "english": "Sports",
+      "arabic": "Riyadat",
+      "arabic_script": "رياضة",
+      "tag_words": ["الرياضة", "الرايضة", "رياضه", "Sports"],
+      "keywords": {
+        "3": ["sports", "sport", "walkathon", "cyclothon", "marathon", "tournament", "cricket", "badminton", "football", "volleyball", "basketball", "padel", "pickleball", "swimming", "bowling", "carrom", "table tennis", "tennis", "chess", "kabaddi", "hockey", "athletics", "race", "running", "cycling", "trophy", "medal", "yoga", "gym", "workout", "exercise", "play zone", "turf", "truf", "team selection", "الرياضة", "رياضة", "رياضي", "الرايضة", "رايضة", "ورزش", "كهيل", "کھیل", "كرکٹ", "كركٹ", "مسابقة", "مقابلة"],
+        "2": ["match", "competition", "fitness", "team", "game", "games", "play", "players", "physical", "walk", "hiking", "hike", "trekking", "trek", "picnic", "outdoor", "تفريح"],
+        "1": ["series"]
+      }
+    },
+    "cleaning": {
+      "english": "Cleaning",
+      "arabic": "Nazafat",
+      "arabic_script": "نظافة",
+      "tag_words": ["النظافة", "نظافه", "نظافت", "Cleaning"],
+      "keywords": {
+        "3": ["cleaning", "cleanliness", "clean-up", "cleanup", "clean up", "hygiene", "sanitation", "sweeping", "swachh", "garbage", "waste", "dustbin", "litter", "disinfection", "fogging", "fumigation", "pest control", "nazafat", "safai", "نظافة", "نظافت", "نظيف", "صفائي", "صفاي", "صفائى", "كچرا", "كچرو", "ستهرائ"],
+        "2": ["clean", "broom", "brooms", "trash", "dust", "wash", "washing"],
+        "1": []
+      }
+    }
+  }
+}
