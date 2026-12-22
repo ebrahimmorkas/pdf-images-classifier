@@ -7,6 +7,20 @@ $App = $PSScriptRoot
 Set-Location $App
 Start-Transcript -Path (Join-Path $App "install_log.txt") -Force | Out-Null
 
+# Turn off "QuickEdit" for this window only: otherwise one click inside the window pauses
+# the whole setup until a key is pressed, and it looks frozen.
+try {
+    Add-Type -Namespace Setup -Name Con -MemberDefinition @'
+[DllImport("kernel32.dll")] public static extern System.IntPtr GetStdHandle(int h);
+[DllImport("kernel32.dll")] public static extern bool GetConsoleMode(System.IntPtr h, out uint m);
+[DllImport("kernel32.dll")] public static extern bool SetConsoleMode(System.IntPtr h, uint m);
+'@
+    $hIn = [Setup.Con]::GetStdHandle(-10); $mode = 0
+    if ([Setup.Con]::GetConsoleMode($hIn, [ref]$mode)) {
+        [void][Setup.Con]::SetConsoleMode($hIn, (($mode -bor 0x80) -band (-bnot 0x40)))   # EXTENDED_FLAGS on, QUICK_EDIT off
+    }
+} catch { }
+
 function Download($url, $out) {
     # curl.exe (built into Windows 10/11) retries and resumes; much faster than Invoke-WebRequest
     $curl = Join-Path $env:SystemRoot "System32\curl.exe"
@@ -34,6 +48,43 @@ function Show-Overall($n, $text) {
 function Step($n, $text) {
     Write-Host ""; Write-Host "[$n/5] $text" -ForegroundColor Cyan
     Show-Overall $n $text
+}
+function Get-FolderMB($dirs) {
+    $bytes = 0L
+    foreach ($d in $dirs) {
+        if (-not (Test-Path $d)) { continue }
+        $part = 0L
+        try { foreach ($fi in ([IO.DirectoryInfo]$d).EnumerateFiles("*", [IO.SearchOption]::AllDirectories)) { $part += $fi.Length } }
+        catch {   # a file being written right now can stop the fast count: count again, skipping it
+            $part = (Get-ChildItem $d -Recurse -File -Force -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum
+        }
+        $bytes += [int64]$part
+    }
+    return [int]($bytes / 1MB)
+}
+# Runs a program and, every 10 s, shows how much it has written into $dirs - so the window
+# never looks frozen, even while the program itself prints nothing. Returns the exit code.
+function Run-WithBar($exe, $argString, $dirs, $expectMB, $label, $step, $fromPct, $toPct) {
+    $baseMB = Get-FolderMB $dirs
+    $proc = Start-Process -FilePath $exe -ArgumentList $argString -NoNewWindow -PassThru
+    [void]$proc.Handle                              # keeps the exit code readable after it finishes
+    $t0 = Get-Date; $lastShown = -1
+    while (-not $proc.WaitForExit(10000)) {
+        $mb = (Get-FolderMB $dirs) - $baseMB
+        $pct = [math]::Max(0, [math]::Min(99, [int](100 * $mb / $expectMB)))
+        $mins = [int][math]::Floor(((Get-Date) - $t0).TotalMinutes)
+        $ProgressPreference = "Continue"
+        Write-Progress -Id 1 -Activity "PDF Classifier setup - step $step of 5" -PercentComplete ($fromPct + [int](($toPct - $fromPct) * $pct / 100)) `
+            -Status "${label}: $pct% ($mb of ~$expectMB MB, $mins min so far)"
+        $ProgressPreference = "SilentlyContinue"
+        if ($pct -ge $lastShown + 5 -and $mb -gt 0) {
+            $filled = [int][math]::Floor($pct / 5)
+            Write-Host ("  ${label}: [" + ("#" * $filled) + ("-" * (20 - $filled)) + "] $pct%  ($mb of ~$expectMB MB, $mins min)") -ForegroundColor DarkCyan
+            $lastShown = $pct
+        }
+    }
+    if ($proc.ExitCode -eq 0) { Write-Host "  ${label}: [####################] 100%" -ForegroundColor DarkCyan }
+    return $proc.ExitCode
 }
 function Fail($text) {
     Write-Host ""; Write-Host "INSTALLATION FAILED: $text" -ForegroundColor Red
@@ -110,16 +161,33 @@ try {
 
     # ---------------------------------------------------------------- 3. libraries
     Step 3 "Installing components - the biggest download, this can take 10-20 minutes"
-    & $venvPy -m pip install --upgrade pip --quiet --disable-pip-version-check
-    Write-Host "  The download progress of each component is shown below (the largest one is about 200 MB)."
-    & $venvPy -m pip install -r (Join-Path $App "requirements.txt") --progress-bar on --disable-pip-version-check
-    if ($LASTEXITCODE -ne 0) { Fail "Installing the libraries failed (see messages above)." }
+    $pipNet = @("--timeout", "60", "--retries", "10", "--disable-pip-version-check")   # slow internet: wait, retry, never hang forever
+    & $venvPy -m pip install --upgrade pip --quiet @pipNet
+    Write-Host "  First the components are downloaded (a bar is shown for each one), then they are"
+    Write-Host "  unpacked - pip itself prints nothing while unpacking, so the installer shows an"
+    Write-Host "  'Installing' bar below. Please do not close the window."
+    $pipLog = Join-Path $env:TEMP "PDFClassifier_pip_log.txt"
+    Remove-Item $pipLog -ErrorAction SilentlyContinue
+    $req = Join-Path $App "requirements.txt"
+    $pipArgs = "-m pip install -r `"$req`" --progress-bar on --log `"$pipLog`" " + ($pipNet -join " ")
+    # a complete install is about 1330 MB on disk (measured)
+    $pipExit = Run-WithBar $venvPy $pipArgs @(Join-Path $venv "Lib\site-packages") 1330 "Installing" 3 12 65
+    if ($pipExit -ne 0) {
+        if (Test-Path $pipLog) {                     # put pip's own error details into install_log.txt
+            Write-Host "  --- last lines of the pip log ---"
+            Get-Content $pipLog -Tail 40 | ForEach-Object { Write-Host "  $_" }
+        }
+        Fail "Installing the libraries failed (exit code $pipExit). Check the internet and run install.bat again - it continues where it stopped."
+    }
     Write-Host "  Done."
 
     # ---------------------------------------------------------------- 4. AI models
-    Step 4 "Downloading app data (about 1 GB)"
-    & $venvPy -m app.download_models
-    if ($LASTEXITCODE -ne 0) { Fail "Downloading the app data failed." }
+    Step 4 "Downloading app data (about 1.4 GB)"
+    $hfHome = if ($env:HF_HOME) { $env:HF_HOME } else { Join-Path $env:USERPROFILE ".cache\huggingface" }
+    $ocrHome = if ($env:EASYOCR_MODULE_PATH) { $env:EASYOCR_MODULE_PATH } else { Join-Path $env:USERPROFILE ".EasyOCR" }
+    # already downloaded earlier -> finishes in seconds; a fresh download is about 1430 MB (measured)
+    $dlExit = Run-WithBar $venvPy "-m app.download_models" @($hfHome, $ocrHome) 1430 "Downloading" 4 65 97
+    if ($dlExit -ne 0) { Fail "Downloading the app data failed (exit code $dlExit). Check the internet and run install.bat again." }
 
     # ---------------------------------------------------------------- 5. shortcut
     Step 5 "Desktop shortcut"

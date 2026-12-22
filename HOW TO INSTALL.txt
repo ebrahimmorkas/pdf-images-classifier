@@ -11,6 +11,11 @@ PDF Row Classifier - installation on a new computer
    - If Windows shows "Windows protected your PC", click "More info" > "Run anyway".
    - It downloads about 2 GB and takes 10-30 minutes. Leave the window open until it
      says  SETUP COMPLETE.
+   - Step 3 is the longest. It first downloads (a bar per component), then unpacks:
+     the "Installing: [####----] 40%" bar shows it is still working. On a slow laptop
+     this can take 15-30 minutes - that is normal, please wait.
+   - If the window closes or the internet drops, just run install.bat again -
+     finished parts are not downloaded again.
 
 4. Double-click the new  "PDF Classifier"  icon on the Desktop.
    The app opens in its own window. Close the window when you are done -

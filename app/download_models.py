@@ -14,13 +14,13 @@ def main():
     from .settings import load_config
     cfg = load_config(Path(__file__).resolve().parent.parent)
 
-    print("  Part 1 of 2: image model (about 600 MB)...", flush=True)
+    print("  Part 1 of 2: image model (about 1.2 GB)...", flush=True)
     from transformers.utils import logging as hf_logging
     hf_logging.set_verbosity_error()
     from .image_classifier import ImageClassifier
     ImageClassifier(cfg["clip_model"])
 
-    print("  Part 2 of 2: text reading models (about 100 MB)...", flush=True)
+    print("  Part 2 of 2: text reading models (about 300 MB)...", flush=True)
     try:   # use the Windows certificate store for the download
         import truststore
         truststore.inject_into_ssl()
