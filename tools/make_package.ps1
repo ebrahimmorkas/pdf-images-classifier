@@ -1,10 +1,12 @@
 # Builds dist\PDF-Classifier-Setup.zip - the file to copy to another computer.
 # The program code is shipped compiled (no readable .py source, comments/docstrings removed)
-# and the web page is embedded inside it. keywords.json / jamaats.json / config.json stay editable.
+# and the web page is embedded inside it. keywords.json / jamaats.json / activities.json / config.json stay editable.
 # Usage: powershell -ExecutionPolicy Bypass -File tools\make_package.ps1
+# Another Python 3.12 can be used with:  -Python C:\path\python.exe
+param([string]$Python)
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
-$py = Join-Path $root ".venv\Scripts\python.exe"          # Python 3.12 - same version the installer installs
+$py = if ($Python) { $Python } else { Join-Path $root ".venv\Scripts\python.exe" }          # Python 3.12 - same version the installer installs
 $stage = Join-Path $env:TEMP "PDF-Classifier-stage\PDF Classifier"
 $dist = Join-Path $root "dist"
 $zip = Join-Path $dist "PDF-Classifier-Setup.zip"
@@ -24,7 +26,7 @@ $left = @(Get-ChildItem $stage -Recurse -Filter *.py)
 if ($left.Count) { throw "readable source left in package: $($left.Name -join ', ')" }
 
 # 2. settings, installer, launchers
-foreach ($item in @("keywords.json", "jamaats.json", "requirements.txt", "install.bat", "install.ps1", "HOW TO INSTALL.txt")) {
+foreach ($item in @("keywords.json", "jamaats.json", "activities.json", "requirements.txt", "install.bat", "install.ps1", "HOW TO INSTALL.txt")) {
     Copy-Item (Join-Path $root $item) -Destination $stage
 }
 # config.json: only the user-facing settings (technical defaults are inside the compiled code)

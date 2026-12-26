@@ -22,7 +22,7 @@ for ev in pl.process(sys.argv[1], cfg["images_per_row"]):
         f"img{im['index']}: {im['final']} [{im['how']}] tag={im['tag']} clip={im['image_model']['label']}:{im['image_model']['confidence']}"
         + (f" photoTxt={im['photo_text_matches']}" if im["photo_text_matches"] else "")
         for im in ev["images"])
-    print(f"ROW {ev['row']} p{ev['page']} ({time.time() - t:.1f}s) => {ev['final']} | text[{ev['text_source']}]={ev['text_matches']} | {imgs}")
+    print(f"ROW {ev['row']} p{ev['page']} ({time.time() - t:.1f}s) => {ev['final']} | activity={ev['activity']['name'] or '?'}:{ev['activity']['score']}{'' if ev['activity']['sure'] else ' (check)'} | text[{ev['text_source']}]={ev['text_matches']} | {imgs}")
     t = time.time()
     if ev["row"] >= max_rows:
         break

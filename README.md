@@ -37,17 +37,34 @@ To uninstall: delete those two folders, the app folder and the Desktop shortcut.
 Per photo, strongest evidence first:
 
 1. **Category tag under the photo** (`الطب`, `الرياضة`, `النظافة`) — newer reports print these.
-2. **Text written inside the photo** (banners/posters, read by OCR).
-3. **Keywords in the row text** (English + Arabic script, see `keywords.json`).
+2. **The recognised activity** — its official category in `activities.json` (only when the match is certain).
+3. **Text written inside the photo** (banners/posters, read by OCR).
+4. **Keywords in the row text** (English + Arabic script, see `keywords.json`).
    If the image model disagrees with the text, the text wins and the result is
    marked *"image was probably misclassified"*.
-4. **Image model** (OpenAI CLIP, zero-shot). It also has a "not conclusive" class for
+5. **Image model** (OpenAI CLIP, zero-shot). It also has a "not conclusive" class for
    group photos / meetings, so it does not guess blindly.
 
 If the photos of one row end up in different categories, the row is shown as **Mixed**.
 
 Digital PDFs: text is read directly from the PDF (~1 s per row).
 Scanned PDFs (each page is one picture): text is read with OCR (~5–15 s per row).
+
+## Activities and counts
+
+Every row of the PDF is one activity. Its description is compared with the templates in
+`activities.json`, ignoring the parts that change (Jamaat name, number of participants).
+Uncertain matches are marked *"please check"* and can be changed in the **Activity** list;
+an activity that is not in the list is counted as "Other / not identified".
+
+The Excel keeps everything on one sheet, in blocks side by side:
+
+| columns | content |
+|---|---|
+| A–E | Jamiat, Jamaat, "done" per category (as before) |
+| F–J | per Jamaat: total, Tibb / Riyadah / Nazafat counts, each activity with its count |
+| L–P | per Jamiat: total and Tibb / Riyadah / Nazafat counts |
+| R–W | per Jamiat and activity: times performed, number of Jamaats, and which Jamaats |
 
 ## Settings
 
@@ -64,7 +81,11 @@ Scanned PDFs (each page is one picture): text is read with OCR (~5–15 s per ro
 `jamaats.json` — official Jamaat list (English name, Jamiat, Arabic name). The Arabic title of
 each row is matched to it, and the Excel gets the **English** Jamaat and Jamiat names only.
 Matches that are not certain are marked *"please check"* on the page with possible names to click.
-To update the list: `.venv\Scripts\python.exe tools\import_jamaats.py "Arabic Names.xlsx"`, then restart.
+To update the list: `.venv\Scripts\python.exe tools\import_jamaats.py "Existing Biweekly Report Excel.xlsx"` (sheet `Jamaats`), then restart.
+
+`activities.json` — official activities (programs) with their description template and category.
+Made from the `Programs` sheet of the biweekly report workbook; when a program is added or reworded run
+`.venv\Scripts\python.exe tools\import_activities.py "Existing Biweekly Report Excel.xlsx"`, then restart.
 
 `keywords.json` — add/remove keywords per category (weight 3 strong … 1 weak). Restart after editing.
 

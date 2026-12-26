@@ -7,9 +7,10 @@ before the next row starts. The ML models themselves are loaded once and reused
 
 Evidence used per image, strongest first:
   1. category tag printed under the photo (e.g. 'الطب', 'الرياضة')
-  2. text written inside the photo (banners, posters)
-  3. keywords in the row's text
-  4. the image model (CLIP)
+  2. the activity recognised from the row's description (its official category)
+  3. text written inside the photo (banners, posters)
+  4. keywords in the row's text
+  5. the image model (CLIP)
 """
 import base64
 import gc
@@ -19,6 +20,7 @@ import numpy as np
 import pymupdf
 from PIL import Image
 
+from .activities import ActivityMatcher
 from .image_classifier import ImageClassifier
 from .jamaats import JamaatMatcher
 from .ocr import read_text
@@ -43,6 +45,7 @@ class Pipeline:
         self.text_clf = TextClassifier(root / "keywords.json")
         self.img_clf = ImageClassifier(config["clip_model"])
         self.jamaats = JamaatMatcher(root / "jamaats.json")
+        self.activities = ActivityMatcher(root / "activities.json")
 
     def name(self, cat):
         c = self.text_clf.categories
@@ -112,7 +115,7 @@ class Pipeline:
         return tags
 
     # ------------------------------------------------------------------ decision
-    def _decide_image(self, tag, clip_res, photo_txt_res, row_txt_res):
+    def _decide_image(self, tag, activity, clip_res, photo_txt_res, row_txt_res):
         name = self.name
         clip_label, clip_conf = clip_res["label"], clip_res["confidence"]
         img_ok = clip_label != UNINFORMATIVE and clip_conf >= self.cfg["image_min_confidence"]
@@ -122,6 +125,9 @@ class Pipeline:
 
         if tag:
             return tag, "tag", f"Tag under the photo says {name(tag)}"
+        if activity["sure"]:
+            return activity["category"], "activity", \
+                f"The activity '{activity['name']}' belongs to {name(activity['category'])}"
         if photo_txt_res["label"]:
             return photo_txt_res["label"], "text_in_photo", \
                 f"Text written inside the photo says {name(photo_txt_res['label'])}"
@@ -178,6 +184,7 @@ class Pipeline:
         row_rect = pymupdf.Rect(x0 / scale, y0 / scale, x1 / scale, y1 / scale) & page.rect
         text, text_src = self._region_text(page, row_rect, scanned, self.cfg["ocr_dpi"], 2200)
         txt_res = self.text_clf.classify(text)
+        activity = self.activities.match(text)
         min_s = self.cfg["text_min_score"]
         text_is_clear = sum(1 for s in txt_res["scores"].values() if s >= min_s) == 1
 
@@ -189,10 +196,11 @@ class Pipeline:
             clip_res = self.img_clf.classify(crop)
             photo_text = ""
             # OCR inside the photo only when needed (it is the slowest step)
-            if self.cfg["ocr_text_inside_photos"] and not tag and not text_is_clear:
+            if self.cfg["ocr_text_inside_photos"] and not tag \
+                    and not activity["sure"] and not text_is_clear:
                 photo_text = read_text(self.cfg["ocr_languages"], crop, max_side=900)
             ptxt_res = self.text_clf.classify(photo_text)
-            final, how, reason = self._decide_image(tag, clip_res, ptxt_res, txt_res)
+            final, how, reason = self._decide_image(tag, activity, clip_res, ptxt_res, txt_res)
             images.append({
                 "index": i + 1,
                 "thumb": _thumb_b64(crop),
@@ -224,6 +232,7 @@ class Pipeline:
             warnings.append(f"Expected {n} images in this row but found {len(row['photos'])}")
         return {
             "type": "row", "row": row_no, "page": page_no, "place": place, "jamaat": jamaat,
+            "activity": activity,
             "text": text, "text_source": text_src,
             "text_matches": {c: m for c, m in txt_res["matches"].items() if m},
             "text_label": txt_res["label"],

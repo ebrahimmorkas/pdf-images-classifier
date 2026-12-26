@@ -34,6 +34,11 @@
   .place { width:100%; max-width:420px; font-size:16px; font-weight:600; padding:6px 10px; border:1px solid var(--line); border-radius:8px; }
   .place.check { border-color:var(--warn); background:#fff7ed; }
   .jm { font-size:12px; color:var(--muted); margin:4px 0 10px; display:flex; flex-direction:column; gap:3px; }
+  .act { display:flex; flex-wrap:wrap; gap:6px 8px; align-items:center; font-size:12px; color:var(--muted); margin:0 0 10px; }
+  .act select { max-width:420px; }
+  .act select.check { border-color:var(--warn); background:#fff7ed; }
+  .act .ok { color:var(--spo); font-weight:600; }
+  .act .chk { color:var(--warn); font-weight:600; }
   .jm .ar { direction:rtl; display:inline-block; font-size:14px; color:#333; }
   .jm .ok { color:var(--spo); font-weight:600; }
   .jm .chk { color:var(--warn); font-weight:600; }
@@ -91,10 +96,12 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt
 
 // state: one entry per row, holding the result and the user's edits
 let rows = [], pdfName = "", finished = false, currentJob = null;
+let ACTIVITIES = [];       // official programs: [{name, category}]
 const JAMIAT_OF = {};      // English Jamaat name (upper case) -> Jamiat, from the official list
 
 fetch("/api/config").then(r => r.json()).then(c => {
   document.getElementById("n").value = c.images_per_row;
+  ACTIVITIES = c.activities || [];
   for (const j of c.jamaats || []) JAMIAT_OF[j.jamaat.toUpperCase()] = j.jamiat;
   document.getElementById("jamaat-list").innerHTML =
     (c.jamaats || []).map(j => `<option value="${esc(j.jamaat)}">${esc(j.jamiat)}</option>`).join("");
@@ -103,8 +110,11 @@ const inList = name => Object.prototype.hasOwnProperty.call(JAMIAT_OF, (name || 
 // a row's name needs a look when the automatic match was not certain and the user has not changed it
 const needsCheck = r => !inList(r.jamaat) || (!r.match.sure && r.jamaat === r.orig.jamaat);
 
+// the activity needs a look when it was not recognised with certainty and the user has not chosen one
+const activityCheck = r => !r.activityChosen && !r.act.sure;
+
 function rowCats(r) { return [...new Set(r.images.map(im => im.choice).filter(Boolean))].sort(); }
-function rowEdited(r) { return r.jamaat !== r.orig.jamaat || r.images.some(im => im.choice !== im.final) || !r.include; }
+function rowEdited(r) { return r.jamaat !== r.orig.jamaat || r.activity !== r.act.name || r.images.some(im => im.choice !== im.final) || !r.include; }
 
 function refreshBar() {
   const counts = {};
@@ -114,8 +124,10 @@ function refreshBar() {
     Object.entries(counts).map(([c,n]) => `${chip(c === "null" || c === "undefined" ? null : c)} <b>${n}</b>`).join(" ") : "";
   const edited = rows.filter(rowEdited).length;
   const toCheck = rows.filter(r => r.include && needsCheck(r)).length;
+  const actCheck = rows.filter(r => r.include && activityCheck(r)).length;
   document.getElementById("editcount").innerHTML = [
     toCheck ? `<span style="color:var(--warn)">⚠ ${toCheck} Jamaat name(s) to check</span>` : "",
+    actCheck ? `<span style="color:var(--warn)">⚠ ${actCheck} activity(ies) to check</span>` : "",
     edited ? `${edited} row(s) edited by you` : ""].filter(Boolean).join(" · ");
   document.getElementById("excel").disabled = !rows.length || !finished;
   document.getElementById("bar").hidden = !rows.length;
@@ -128,6 +140,37 @@ function refreshRowHead(r) {
   r.el.querySelector(".rowedit").textContent = rowEdited(r) ? "✎ edited" : "";
   r.el.classList.toggle("excluded", !r.include);
   refreshJamaat(r);
+  refreshActivity(r);
+}
+
+function refreshActivity(r) {
+  const check = activityCheck(r);
+  r.el.querySelector(".activity").classList.toggle("check", check);
+  r.el.querySelector(".actstate").innerHTML =
+    !check ? `<span class="ok">✓ ${r.activityChosen ? "Chosen" : "Recognised"}</span>` :
+    r.activity ? `<span class="chk">⚠ Best guess (${Math.round(r.act.score * 100)}% match) – please check</span>` :
+    `<span class="chk">⚠ Not recognised – please choose; otherwise it is counted as "Other / not identified"</span>`;
+}
+
+function setActivity(r, name) {
+  r.activity = name; r.activityChosen = true;
+  r.el.querySelector(".activity").value = name;
+  // photos without a printed tag follow the activity's official category, unless changed by hand
+  const known = ACTIVITIES.find(a => a.name === name);
+  if (known) r.images.forEach((im, j) => {
+    if (im.how === "tag" || im.byHand) return;
+    const sel = r.el.querySelector(`select[data-img="${j}"]`);
+    sel.value = known.category; applyImage(r, sel);
+  });
+  refreshRowHead(r); refreshBar();
+}
+
+function applyImage(r, sel) {
+  const im = r.images[+sel.dataset.img];
+  im.choice = sel.value || null;
+  sel.className = sel.value;
+  sel.parentElement.querySelector(".imgedit").textContent =
+    im.choice !== im.final ? `✎ changed (was ${label(im.final)})` : "";
 }
 
 function refreshJamaat(r) {
@@ -144,7 +187,8 @@ function refreshJamaat(r) {
 
 function renderRow(ev) {
   const match = ev.jamaat || { jamaat: "", score: 0, sure: false, alternatives: [] };
-  const r = { ...ev, match, orig: { jamaat: match.jamaat }, jamaat: match.jamaat, include: true };
+  const act = ev.activity || { name: "", score: 0, sure: false, alternatives: [] };
+  const r = { ...ev, act, activity: act.name, activityChosen: false, match, orig: { jamaat: match.jamaat }, jamaat: match.jamaat, include: true };
   r.images.forEach(im => im.choice = im.final);
   const idx = rows.push(r) - 1;
 
@@ -162,6 +206,11 @@ function renderRow(ev) {
   }).join("");
   const kws = Object.entries(r.text_matches).map(([c,m]) => `${NAMES[c][0]}: <span class="kw">${esc(m.join(", "))}</span>`).join(" · ") || "<i>no keywords found</i>";
 
+  const actOpts = `<option value="">Other / not identified</option>` + CATS.map(c =>
+    `<optgroup label="${label(c)}">` + ACTIVITIES.filter(a => a.category === c).map(a =>
+      `<option value="${esc(a.name)}" ${a.name === act.name ? "selected" : ""}>${esc(a.name)}</option>`).join("") + "</optgroup>").join("");
+  const actAlts = act.sure ? [] : [act.name, ...act.alternatives].filter(Boolean);
+
   const el = document.createElement("div");
   el.className = "row";
   el.innerHTML = `<div class="rowhead"><div class="n">Row ${r.row}</div><div class="p">Page ${r.page}</div>
@@ -177,6 +226,10 @@ function renderRow(ev) {
           `<div>Possible: ${[match.jamaat, ...match.alternatives].filter(Boolean).slice(0, 5).map(a =>
             `<button type="button" class="alt" data-name="${esc(a)}">${esc(a)}</button>`).join("")}</div>` : ""}
       </div>
+      <div class="act"><b>Activity</b> <select class="activity" title="Change if the activity is wrong">${actOpts}</select>
+        <span class="actstate"></span>
+        ${actAlts.length ? `<div>Possible: ${actAlts.map(a =>
+          `<button type="button" class="alt actalt" data-name="${esc(a)}">${esc(a)}</button>`).join("")}</div>` : ""}</div>
       <div class="imgs">${imgs}</div>
       <div class="text"><div>Keywords found: ${kws}</div>
         <div class="ar">${esc(r.text)}</div></div>
@@ -184,18 +237,17 @@ function renderRow(ev) {
   r.el = el;
 
   el.querySelector(".place").addEventListener("input", e => { r.jamaat = e.target.value; refreshRowHead(r); refreshBar(); });
-  el.querySelectorAll(".alt").forEach(b => b.addEventListener("click", () => {
+  el.querySelectorAll(".jm .alt").forEach(b => b.addEventListener("click", () => {
     r.jamaat = b.dataset.name; el.querySelector(".place").value = r.jamaat;
     r.match = { ...r.match, sure: true };          // the user picked it - no longer a guess
     refreshRowHead(r); refreshBar();
   }));
   el.querySelector(".include").addEventListener("change", e => { r.include = e.target.checked; refreshRowHead(r); refreshBar(); });
-  el.querySelectorAll("select").forEach(sel => sel.addEventListener("change", e => {
-    const im = r.images[+sel.dataset.img];
-    im.choice = sel.value || null;
-    sel.className = sel.value;
-    sel.parentElement.querySelector(".imgedit").textContent =
-      im.choice !== im.final ? `✎ changed (was ${label(im.final)})` : "";
+  el.querySelectorAll(".actalt").forEach(b => b.addEventListener("click", () => setActivity(r, b.dataset.name)));
+  el.querySelector(".activity").addEventListener("change", e => setActivity(r, e.target.value));
+  el.querySelectorAll("select[data-img]").forEach(sel => sel.addEventListener("change", () => {
+    r.images[+sel.dataset.img].byHand = true;
+    applyImage(r, sel);
     refreshRowHead(r); refreshBar();
   }));
   document.getElementById("rows").appendChild(el);
@@ -205,7 +257,7 @@ function renderRow(ev) {
 document.getElementById("excel").addEventListener("click", async () => {
   const btn = document.getElementById("excel"), status = document.getElementById("status");
   const payload = { filename: pdfName,
-    rows: rows.filter(r => r.include).map(r => ({ jamaat: r.jamaat.trim(), categories: rowCats(r) })) };
+    rows: rows.filter(r => r.include).map(r => ({ jamaat: r.jamaat.trim(), categories: rowCats(r), activity: r.activity })) };
   btn.disabled = true; status.textContent = "Generating Excel…";
   // desktop window: native "Save As" dialog
   if (window.pywebview && window.pywebview.api && window.pywebview.api.save_excel) {

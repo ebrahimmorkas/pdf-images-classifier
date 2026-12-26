@@ -27,6 +27,8 @@ CONFIG = load_config(ROOT)
 KEYWORDS = json.loads((ROOT / "keywords.json").read_text(encoding="utf-8"))
 _JAMAATS_FILE = ROOT / "jamaats.json"
 JAMAATS = json.loads(_JAMAATS_FILE.read_text(encoding="utf-8"))["jamaats"] if _JAMAATS_FILE.exists() else []
+_ACTIVITIES_FILE = ROOT / "activities.json"
+ACTIVITIES = json.loads(_ACTIVITIES_FILE.read_text(encoding="utf-8"))["activities"] if _ACTIVITIES_FILE.exists() else []
 
 app = FastAPI(title="PDF Row Classifier", docs_url=None, redoc_url=None, openapi_url=None)
 _ctx = mp.get_context("spawn")
@@ -67,12 +69,13 @@ def favicon():
 def get_config():
     # read from the JSON files - no AI model is loaded just to open the page
     return {"images_per_row": CONFIG["images_per_row"], "categories": KEYWORDS["categories"],
-            "jamaats": [{"jamaat": e["jamaat"], "jamiat": e["jamiat"]} for e in JAMAATS]}
+            "jamaats": [{"jamaat": e["jamaat"], "jamiat": e["jamiat"]} for e in JAMAATS],
+            "activities": [{"name": e["name"], "category": e["category"]} for e in ACTIVITIES]}
 
 
 @app.post("/api/excel")
 async def excel(payload: dict = Body(...)):
-    """Body: {'filename': 'report.pdf', 'rows': [{'jamaat': str, 'categories': [...]}, ...]}"""
+    """Body: {'filename': 'report.pdf', 'rows': [{'jamaat': str, 'categories': [...], 'activity': str}, ...]}"""
     data = build_excel(payload.get("rows", []))
     base = Path(payload.get("filename") or "report").stem
     name = f"{base} - results.xlsx"

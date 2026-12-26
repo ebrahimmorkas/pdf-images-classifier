@@ -1,10 +1,20 @@
 {
-"source": "Arabic Names.xlsx",
+"source": "Existing Biweekly Report Excel.xlsx",
 "jamaats": [
 {
 "jamiat": "AHMEDABAD",
 "jamaat": "AHMEDABAD",
 "arabic": "احمداباد"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "ANANDPURA",
+"arabic": "اْنند ثثوره"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "BADGAON",
+"arabic": "ورككام"
 },
 {
 "jamiat": "AHMEDABAD",
@@ -18,78 +28,8 @@
 },
 {
 "jamiat": "AHMEDABAD",
-"jamaat": "DHOLKA",
-"arabic": "دهولقة"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "FAKHRI MOHALLA (AHMEDABAD)",
-"arabic": "فخري محلة - احمداباد"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "KAPADWANJ",
-"arabic": "كثثرونج"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "KAUKA",
-"arabic": "كؤكا"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "KHAMBAT",
-"arabic": "كهمبات"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "PALANPUR",
-"arabic": "پالنپور"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "PISAWADA",
-"arabic": "پيساورا"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "QUTBI (AHMEDABAD)",
-"arabic": "قطبي محلة (احمداباد)"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "SAMI (QURA SAMANIYAH)",
-"arabic": "سمي - قرى ثمانية"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "SIDHPUR",
-"arabic": "سيدهپور"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "UMRETH",
-"arabic": "امريتهـ"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "VATWA (AHMEDABAD)",
-"arabic": "وضضوا (احمداباد)"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "VIRAMGAM (ALIGARH)",
-"arabic": "عليككرٌهـ ويرمككام"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "VIRDI",
-"arabic": "ويردي"
-},
-{
-"jamiat": "AHMEDABAD",
-"jamaat": "BADGAON",
-"arabic": "ورككام"
+"jamaat": "BHADREWADI",
+"arabic": "بهدرسس وارٌي"
 },
 {
 "jamiat": "AHMEDABAD",
@@ -98,8 +38,28 @@
 },
 {
 "jamiat": "AHMEDABAD",
-"jamaat": "DAWOODI MOHALLA (AHMEDABAD)",
-"arabic": "داؤدي محلة (احمداباد)"
+"jamaat": "CHANASMA",
+"arabic": "Chanasma"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "CHHAPI",
+"arabic": "ححهاثثي"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "DAKOR",
+"arabic": "داكور"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "DEESA",
+"arabic": "ديسا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "DENMAL",
+"arabic": "دينمال"
 },
 {
 "jamiat": "AHMEDABAD",
@@ -118,8 +78,73 @@
 },
 {
 "jamiat": "AHMEDABAD",
+"jamaat": "DHOLERA",
+"arabic": "دهوليرا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "DHOLKA",
+"arabic": "دهولقة"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "FAKHRI MOHALLA (AHMEDABAD)",
+"arabic": "فخري محلة - احمداباد"
+},
+{
+"jamiat": "AHMEDABAD",
 "jamaat": "GANDHINAGAR",
 "arabic": "ككاندهينگر"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "GUJARAT PATAN",
+"arabic": "ككجرات ثثاطن"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "HARIJ",
+"arabic": "هريج"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "JASUPURA",
+"arabic": "جسوثثوره"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "JUHAPURA (AHMEDABAD)",
+"arabic": "جوهو ثثورا (احمداباد)"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KAPADWANJ",
+"arabic": "كثثرونج"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KARI",
+"arabic": "كري"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KAUKA",
+"arabic": "كؤكا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KHAKHAL",
+"arabic": "كهاكهل"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KHAMBAT",
+"arabic": "كهمبات"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "KHATANA",
+"arabic": "كهتانا"
 },
 {
 "jamiat": "AHMEDABAD",
@@ -128,8 +153,188 @@
 },
 {
 "jamiat": "AHMEDABAD",
+"jamaat": "MEHSANA",
+"arabic": "مهسانه"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "MOJPUR",
+"arabic": "موجثثور"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "NADIAD",
+"arabic": "ندياد"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "ODHA",
+"arabic": "اودها"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "ONDAL",
+"arabic": "اوندل"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "PALANPUR",
+"arabic": "پالنپور"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "PETLAD",
+"arabic": "ثثيتلاد"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "PISAWADA",
+"arabic": "پيساورا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "QUTBI (AHMEDABAD)",
+"arabic": "قطبي محلة (احمداباد)"
+},
+{
+"jamiat": "AHMEDABAD",
 "jamaat": "RADHANPUR",
 "arabic": "رادهنپور"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "RUGNATHPURA",
+"arabic": "رككناتهثثوره"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SAMI (QURA SAMANIYAH)",
+"arabic": "سمي - قرى ثمانية"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SELAVI",
+"arabic": "selavi"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SEVALIYA",
+"arabic": "سيواليا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SHAKARYA",
+"arabic": "شاكريا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SHIA",
+"arabic": "شيا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SIDHPUR",
+"arabic": "سيدهپور"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "SUDARSHAN",
+"arabic": "سودرشن"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "THASRA",
+"arabic": "تهاسرا"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "TOTANA",
+"arabic": "طوطانه"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "UMRETH",
+"arabic": "امريتهـ"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "VALPURA",
+"arabic": "والثثوره"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "VATWA (AHMEDABAD)",
+"arabic": "وضضوا (احمداباد)"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "VIRAMGAM (ALIGRAH)",
+"arabic": "عليككرٌهـ ويرمككام"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "VIRDI",
+"arabic": "ويردي"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "VISNAGAR",
+"arabic": "ويسنككر"
+},
+{
+"jamiat": "AHMEDABAD",
+"jamaat": "WARID",
+"arabic": "وارد"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "AAMKHOT",
+"arabic": "اْمكهوت"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "AMJHERA",
+"arabic": "امجهيرا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "ANJAD",
+"arabic": "​انجار"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "ANJANBERA",
+"arabic": "انجنبيرا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BABLI",
+"arabic": "بابلي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BAKANER",
+"arabic": "باكنير"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BARDA",
+"arabic": "بردا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BARLEWA",
+"arabic": "بارليوا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BARMANDAL",
+"arabic": "بارمندل"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BARUPHATAK",
+"arabic": "باروثثاتهك"
 },
 {
 "jamiat": "BARWANI",
@@ -143,8 +348,58 @@
 },
 {
 "jamiat": "BARWANI",
+"jamaat": "BARWANIA",
+"arabic": "بروانيا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BAUG",
+"arabic": "باغ"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BHAGAON",
+"arabic": "بهاككا ؤطط"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BHANPURA (MANAWAR)",
+"arabic": "بهانثثورا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BHAURIA",
+"arabic": "بهؤريا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BHESOLA",
+"arabic": "بهيسولا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "BORLAI",
+"arabic": "بورلائي"
+},
+{
+"jamiat": "BARWANI",
 "jamaat": "DAHI",
 "arabic": "دهي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DAWANA",
+"arabic": "دووارا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DESWALIA",
+"arabic": "ديس واليا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DHAMNOD",
+"arabic": "دهامنود"
 },
 {
 "jamiat": "BARWANI",
@@ -153,13 +408,118 @@
 },
 {
 "jamiat": "BARWANI",
+"jamaat": "DHARAMPURI",
+"arabic": "دهرمثثوري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DHARAMRAI",
+"arabic": "دهرم رائي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DHARSEKRA",
+"arabic": "دهارسيكرا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "DUNGAWA",
+"arabic": "دونككا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "GANDHWANI",
+"arabic": "ككندهواني"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "HILADAR",
+"arabic": "هيلادر"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "JALWANIA",
+"arabic": "جلوانيه"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KAKARWAS",
+"arabic": "كـكرواس"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KALIBAVRII",
+"arabic": "كالي باؤري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KALUWANI",
+"arabic": "كالوواني"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KARONI",
+"arabic": "كاروني"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KASRAWAD",
+"arabic": "كسراود"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KATABARI",
+"arabic": "كاتاباري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KESOOR",
+"arabic": "كيسور"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KESUVI",
+"arabic": "كيسووي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KHALGHAT",
+"arabic": "كهلككهات"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KHATTALI",
+"arabic": "كهتّاَلي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "KHERABAD",
+"arabic": "كهيراباد"
+},
+{
+"jamiat": "BARWANI",
 "jamaat": "KHERGONE",
 "arabic": "خيرگون"
 },
 {
 "jamiat": "BARWANI",
+"jamaat": "KUHA",
+"arabic": "كؤها"
+},
+{
+"jamiat": "BARWANI",
 "jamaat": "KUKSHI",
 "arabic": "كوكشي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "LOHARI",
+"arabic": "لوهاري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "LONI",
+"arabic": "لوني"
 },
 {
 "jamiat": "BARWANI",
@@ -173,33 +533,78 @@
 },
 {
 "jamiat": "BARWANI",
-"jamaat": "RAJGARH",
-"arabic": "راجككرهـ"
-},
-{
-"jamiat": "BARWANI",
-"jamaat": "SANAVAD",
-"arabic": "سناود"
-},
-{
-"jamiat": "BARWANI",
-"jamaat": "AMJHERA",
-"arabic": "امجهيرا"
-},
-{
-"jamiat": "BARWANI",
-"jamaat": "DHARAMPURI",
-"arabic": "دهرمثثوري"
-},
-{
-"jamiat": "BARWANI",
-"jamaat": "KASRAWAD",
-"arabic": "كسراود"
-},
-{
-"jamiat": "BARWANI",
 "jamaat": "MANDLESHWAR",
 "arabic": "مندليشور"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "MINDA",
+"arabic": "مندا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "NAGALWARI",
+"arabic": "نغلواري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "NARMADA NAGAR",
+"arabic": "نرمدانككر"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "NASIRPUR",
+"arabic": "نسرثثور"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "NENODA",
+"arabic": "نينودا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "NIVALA",
+"arabic": "نيوالي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "OJHAR",
+"arabic": "اوجهر"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "OLDA",
+"arabic": "اولدا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "PADIYAL",
+"arabic": "ثثديال"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "PALASI",
+"arabic": "ثثلاسي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "PALSOD",
+"arabic": "ثثلسود"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "PATI",
+"arabic": "ثثاتي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "PHELI",
+"arabic": "ثثهِلي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "RAJGARH",
+"arabic": "راجككرهـ"
 },
 {
 "jamiat": "BARWANI",
@@ -213,13 +618,88 @@
 },
 {
 "jamiat": "BARWANI",
+"jamaat": "SANAVAD",
+"arabic": "سناود"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "SANDAR",
+"arabic": "سندر"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "SELKUWWA",
+"arabic": "سيلكُوّوا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "SELWAD",
+"arabic": "سيلواد"
+},
+{
+"jamiat": "BARWANI",
 "jamaat": "SENDHWA",
 "arabic": "سيندهوا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "SINGHANA",
+"arabic": "سنككهانا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "SULGAON",
+"arabic": "سلككاؤطط"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "TALANPUR",
+"arabic": "تلنثثور"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "TALWADI",
+"arabic": "تلوادي"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "TALWARA",
+"arabic": "تلوارا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "TALWARADEEP",
+"arabic": "تلواراديثث"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "TANDA",
+"arabic": "تاندا"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "THEKRI",
+"arabic": "تهيكري"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "UMARBAN",
+"arabic": "امربند"
+},
+{
+"jamiat": "BARWANI",
+"jamaat": "VALPUR",
+"arabic": "والثثور"
 },
 {
 "jamiat": "BHAVNAGAR",
 "jamaat": "AMRELI",
 "arabic": "امريلي"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "BABRA",
+"arabic": "بابرا"
 },
 {
 "jamiat": "BHAVNAGAR",
@@ -238,31 +718,6 @@
 },
 {
 "jamiat": "BHAVNAGAR",
-"jamaat": "GARIYADHAR",
-"arabic": "ككاريادهر"
-},
-{
-"jamiat": "BHAVNAGAR",
-"jamaat": "MAHUVA BUNDAR",
-"arabic": "مهوه بندر"
-},
-{
-"jamiat": "BHAVNAGAR",
-"jamaat": "PALITANA",
-"arabic": "پاليطانـه"
-},
-{
-"jamiat": "BHAVNAGAR",
-"jamaat": "SAVARKUNDLA",
-"arabic": "ساوركندلا"
-},
-{
-"jamiat": "BHAVNAGAR",
-"jamaat": "BABRA",
-"arabic": "بابرا"
-},
-{
-"jamiat": "BHAVNAGAR",
 "jamaat": "CHALALA",
 "arabic": "ححلالة"
 },
@@ -270,6 +725,11 @@
 "jamiat": "BHAVNAGAR",
 "jamaat": "CHITAL",
 "arabic": "ححيتل"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "CHOWK",
+"arabic": "ححوك"
 },
 {
 "jamiat": "BHAVNAGAR",
@@ -283,13 +743,63 @@
 },
 {
 "jamiat": "BHAVNAGAR",
+"jamaat": "GADHAKRA",
+"arabic": "ككادهكرا"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "GARIYADHAR",
+"arabic": "ككاريادهر"
+},
+{
+"jamiat": "BHAVNAGAR",
 "jamaat": "GHOGHA",
 "arabic": "ككهوككها"
 },
 {
 "jamiat": "BHAVNAGAR",
+"jamaat": "HANOL",
+"arabic": "هنول"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "JESAR",
+"arabic": "جيسر"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "KODENAR",
+"arabic": "كودينار"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "KOKAVA",
+"arabic": "كوكاوا"
+},
+{
+"jamiat": "BHAVNAGAR",
 "jamaat": "LATHI",
 "arabic": "لاضضهي"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "LILYA",
+"arabic": "ليليا"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "MAHUVA BUNDAR",
+"arabic": "مهوه بندر"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "MITHAPUR",
+"arabic": "ميضضهاثثور"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "PALITANA",
+"arabic": "پاليطانـه"
 },
 {
 "jamiat": "BHAVNAGAR",
@@ -303,13 +813,63 @@
 },
 {
 "jamiat": "BHAVNAGAR",
+"jamaat": "SALDI",
+"arabic": "سالدي"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "SAVARKUNDLA",
+"arabic": "ساوركندلا"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "SEHORE (GUJ)",
+"arabic": "سيهور"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "TALAJA",
+"arabic": "تلاجا"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "UNA",
+"arabic": "اُونا"
+},
+{
+"jamiat": "BHAVNAGAR",
+"jamaat": "VALABHIPUR",
+"arabic": "ولبهبيثثور"
+},
+{
+"jamiat": "BHAVNAGAR",
 "jamaat": "VISAWADAR",
 "arabic": "ويساودر"
 },
 {
 "jamiat": "BHOPAL",
+"jamaat": "AARUN",
+"arabic": "اْرون"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "ASHOK NAGAR",
+"arabic": "اشوك نككر"
+},
+{
+"jamiat": "BHOPAL",
 "jamaat": "ASHTA",
 "arabic": "اْشته"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "BANKHERI",
+"arabic": "بنكهيري"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "BERASIA",
+"arabic": "بيراسيا"
 },
 {
 "jamiat": "BHOPAL",
@@ -323,8 +883,23 @@
 },
 {
 "jamiat": "BHOPAL",
+"jamaat": "BINA",
+"arabic": "بينا"
+},
+{
+"jamiat": "BHOPAL",
 "jamaat": "BURHANI NAGAR (BHOPAL)",
 "arabic": "برهاني نككر (بهوپال)"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "CHAPARA",
+"arabic": "ححهثثارا"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "DAMOH",
+"arabic": "دموه"
 },
 {
 "jamiat": "BHOPAL",
@@ -333,18 +908,18 @@
 },
 {
 "jamiat": "BHOPAL",
+"jamaat": "GADHARWARA",
+"arabic": "ككادهروارٌه"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "GANJ BASUDA",
+"arabic": "ككنج باسوده"
+},
+{
+"jamiat": "BHOPAL",
 "jamaat": "GUNA",
 "arabic": "گونا"
-},
-{
-"jamiat": "BHOPAL",
-"jamaat": "HAIDARY MOHALLA (BHOPAL)",
-"arabic": "حيدري محلة (بهوثثال)"
-},
-{
-"jamiat": "BHOPAL",
-"jamaat": "HAKIMI MOHALLA BHOPAL",
-"arabic": "حكيمي محلة بهوثثال"
 },
 {
 "jamiat": "BHOPAL",
@@ -353,13 +928,103 @@
 },
 {
 "jamiat": "BHOPAL",
+"jamaat": "HUSAINI MOHALLA (BHOPAL)",
+"arabic": "حسيني محلة (بهوثثال)"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "ICHAWAR",
+"arabic": "اححهاور"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "ITARSI",
+"arabic": "اضضارسي"
+},
+{
+"jamiat": "BHOPAL",
 "jamaat": "JABALPUR",
 "arabic": "جبلپور"
 },
 {
 "jamiat": "BHOPAL",
+"jamaat": "JAWAR",
+"arabic": "Jawar"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "KATNI",
+"arabic": "Katni"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "KHILCHIPUR",
+"arabic": "كهلححيثثور"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "KHUJNERA",
+"arabic": "كهجنيرا"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "KURAWAR",
+"arabic": "كُراور"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "LUCKNOW",
+"arabic": "لكهنؤ"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "MANDI BAMORA",
+"arabic": "مندي بموره"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "MANDI BAMORAH",
+"arabic": "ماندي با موره"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "MANGAULI",
+"arabic": "منككاؤلي"
+},
+{
+"jamiat": "BHOPAL",
 "jamaat": "NARSINGARH",
 "arabic": "نرسنككرهـ"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "PANCHMARI",
+"arabic": "ثثححمري"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "PIPRIYA",
+"arabic": "ثثيثثريا"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "POLAI KALAN",
+"arabic": "Polai Kalan"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "RAISEN",
+"arabic": "رائيسن"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "RAJGARH (BAIORA)",
+"arabic": "راجككرٌهـ"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "SAGAR",
+"arabic": "ساككر"
 },
 {
 "jamiat": "BHOPAL",
@@ -373,28 +1038,28 @@
 },
 {
 "jamiat": "BHOPAL",
-"jamaat": "DAMOH",
-"arabic": "دموه"
+"jamaat": "SIYAMPUR",
+"arabic": "سيامثثور"
 },
 {
 "jamiat": "BHOPAL",
-"jamaat": "LUCKNOW",
-"arabic": "لكهنؤ"
-},
-{
-"jamiat": "BHOPAL",
-"jamaat": "PIPRIYA",
-"arabic": "ثثيثثريا"
-},
-{
-"jamiat": "BHOPAL",
-"jamaat": "SAGAR",
-"arabic": "ساككر"
+"jamaat": "SUHAGPUR",
+"arabic": "سهاككثثور"
 },
 {
 "jamiat": "BHOPAL",
 "jamaat": "VIDISHA",
 "arabic": "ويديشا"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "VIJIPUR",
+"arabic": "ويجيثثور"
+},
+{
+"jamiat": "BHOPAL",
+"jamaat": "ZIRAPUR",
+"arabic": "زيراثثور"
 },
 {
 "jamiat": "BURHANPUR",
@@ -403,13 +1068,78 @@
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "BADGAON (MP)",
+"arabic": "ورككام"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "BHADGAON",
+"arabic": "بهادككاؤطط"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "BHAMGARH",
+"arabic": "بهامككرٌهـ"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "BHUSAWAL",
 "arabic": "بهوساول"
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "BODWED",
+"arabic": "بود ويد"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "BORADI",
+"arabic": "بورادي"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "BURHANPUR",
 "arabic": "برهانپور"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "CHARIYA",
+"arabic": "ححاريا"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "CHIKHLI",
+"arabic": "ححيكهلي"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "CHOPRA",
+"arabic": "ححوثثرٌا"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "DHARANGAON",
+"arabic": "دهرنككاؤطط"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "DHARNI",
+"arabic": "دهارني"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "EDLABAD",
+"arabic": "ادلاباد"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "ERANDOL",
+"arabic": "ايرندول"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "FAIZPUR",
+"arabic": "فيض ثثور"
 },
 {
 "jamiat": "BURHANPUR",
@@ -423,6 +1153,26 @@
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "JAMNER",
+"arabic": "جامنير"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "JAMOD",
+"arabic": "جامود"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "JIRVAN",
+"arabic": "Jirvan"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "KANNOD",
+"arabic": "Kannod"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "KHAMGAON",
 "arabic": "كهام گام"
 },
@@ -433,23 +1183,28 @@
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "KHIRKIYA",
+"arabic": "كهركيا"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "KUSUMKOT",
+"arabic": "كوسومكوت"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "MALKAPUR",
 "arabic": "ملكاپور"
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "MEHKAR",
+"arabic": "مهكر"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "MOHAMMADI MOHALLA (BURHANPUR)",
 "arabic": "محمدي محلة - برهانپور"
-},
-{
-"jamiat": "BURHANPUR",
-"jamaat": "SHIRPUR",
-"arabic": "شيرثثور"
-},
-{
-"jamiat": "BURHANPUR",
-"jamaat": "DHARNI",
-"arabic": "دهارني"
 },
 {
 "jamiat": "BURHANPUR",
@@ -463,8 +1218,93 @@
 },
 {
 "jamiat": "BURHANPUR",
+"jamaat": "PANDHANA",
+"arabic": "ثثندهانه"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "PAROLA",
+"arabic": "ثثارولا"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "RAVER",
+"arabic": "راوير"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "RUSTAMPUR",
+"arabic": "Rustampur"
+},
+{
+"jamiat": "BURHANPUR",
 "jamaat": "SAVDA",
 "arabic": "ساؤده"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "SHIRPUR",
+"arabic": "شيرثثور"
+},
+{
+"jamiat": "BURHANPUR",
+"jamaat": "YAVAL",
+"arabic": "ياول"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "ASANSOL",
+"arabic": "اْسنسول"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "BEHRAMPUR",
+"arabic": "بهرامثثوره"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "BHUBANESHWAR",
+"arabic": "بهوبنيشور"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "CHAS",
+"arabic": "ححهاس"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "CUTTACK",
+"arabic": "كضضك"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "DURGAPUR",
+"arabic": "درككاثثور"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "GAWHATI",
+"arabic": "ككوهاضضي"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "GOPALGANJ",
+"arabic": "ككوثثال ككنج"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "GORAKPUR",
+"arabic": "ككوركهثثور"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "JAMSHEDPUR",
+"arabic": "جمشيدثثور"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "JITNI",
+"arabic": "جتني"
 },
 {
 "jamiat": "CALCUTTA",
@@ -478,8 +1318,23 @@
 },
 {
 "jamiat": "CALCUTTA",
+"jamaat": "NAVANAGAR",
+"arabic": "Navanagar"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "NIAGARH",
+"arabic": "نياككرٌهـ"
+},
+{
+"jamiat": "CALCUTTA",
 "jamaat": "PATNA",
 "arabic": "ثثضضنا"
+},
+{
+"jamiat": "CALCUTTA",
+"jamaat": "RANCHI",
+"arabic": "رانححي"
 },
 {
 "jamiat": "CALCUTTA",
@@ -488,8 +1343,28 @@
 },
 {
 "jamiat": "CALCUTTA",
-"jamaat": "CUTTACK",
-"arabic": "كضضك"
+"jamaat": "SITAMARHI",
+"arabic": "سيتامرٌهي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "ALIRAJPUR",
+"arabic": "عالي راجپور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "AMBA",
+"arabic": "اْمبا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "AMBADABERI",
+"arabic": "امبادابيري"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "AMRALI",
+"arabic": "امرالي"
 },
 {
 "jamiat": "DOHAD",
@@ -498,8 +1373,68 @@
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "BAMANIA",
+"arabic": "بامنيا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "BANDIBAR",
+"arabic": "بانديبار"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "BHABRA",
 "arabic": "بهابره"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "BHIKAPUR",
+"arabic": "بهيكاثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "BHOLAMAL",
+"arabic": "ثثهولمال"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "BODELI",
+"arabic": "بارديلي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "BORI",
+"arabic": "Bori"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "CHANDPUR",
+"arabic": "ححاندثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "CHHATI",
+"arabic": "ححهاتي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "CHOKWANA",
+"arabic": "ححوكوانا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "DEENGARHBARIA",
+"arabic": "دينككرٌهـ باريا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "DEVHUT",
+"arabic": "ديؤهت"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "DHARIYA",
+"arabic": "دهاريا"
 },
 {
 "jamiat": "DOHAD",
@@ -508,8 +1443,43 @@
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "DUDHYA",
+"arabic": "دودهيا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "DUNGRA",
+"arabic": "دونككرا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "ERAL",
+"arabic": "ايرال"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "EZZY MOHALLA(DOHAD)",
 "arabic": "عزي محلة (دوحد)"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "FATEHPURA",
+"arabic": "فتح ثثورا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "GANGARDI",
+"arabic": "ككانككردي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "GARBADA",
+"arabic": "ككربادا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "GHAGHA",
+"arabic": "ككهككها"
 },
 {
 "jamiat": "DOHAD",
@@ -518,8 +1488,13 @@
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "IMADI MOHALLA - DOHAD",
-"arabic": "عمادي محلة دوحد"
+"jamaat": "HARINAGAR",
+"arabic": "هري نككر"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "JHABWA",
+"arabic": "جهابوا"
 },
 {
 "jamiat": "DOHAD",
@@ -528,8 +1503,58 @@
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "JISAWARA",
+"arabic": "جيساوارا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "JOBAT",
+"arabic": "جوبت"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KADWAL",
+"arabic": "كدوال"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KALYANPUR",
+"arabic": "كليانثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KANDANPUR",
+"arabic": "كندنثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KANKARWADI",
+"arabic": "كانكرواري"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "KAWANT",
 "arabic": "كوانت"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KHATLIYA",
+"arabic": "كهاتليا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KHERA",
+"arabic": "كهيرا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KOMBA",
+"arabic": "كومبا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "KOTIKHERA",
+"arabic": "كوتيكهيرا"
 },
 {
 "jamiat": "DOHAD",
@@ -538,13 +1563,53 @@
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "LIMDI",
+"arabic": "ليمرٌي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "LIMKHERA",
+"arabic": "ليمكهيرا"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "LUNAVADA",
 "arabic": "لوناواره"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "MUFADDAL MOHALLA (DOHAD)",
-"arabic": "مفضل محلة (دوحد)"
+"jamaat": "MADRANI",
+"arabic": "مدراني"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "MEGHNAGAR",
+"arabic": "ميككهنككر"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "MORDI",
+"arabic": "موردي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "NANPUR",
+"arabic": "نانثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "PARA",
+"arabic": "ثثارا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "PETLAWAD",
+"arabic": "ثثيتلاود"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "PITOL",
+"arabic": "ثثيتول"
 },
 {
 "jamiat": "DOHAD",
@@ -553,13 +1618,83 @@
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "RAJLA",
+"arabic": "راجلا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "RANAPUR",
+"arabic": "راناثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "RANDHIKPUR",
+"arabic": "رندهيكثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "RANGPUR",
+"arabic": "رنككثثور"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "SAIFEE+BURHANI (DOHAD)",
 "arabic": "سيفي، برهاني (دوحد)"
 },
 {
 "jamiat": "DOHAD",
+"jamaat": "SAJANGARH",
+"arabic": "سجن ككرٌهـ"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SANJELI",
+"arabic": "سنجيلي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SANTRAMPUR",
+"arabic": "سنترامثثور"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SEHRA",
+"arabic": "سهرا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SELONA",
+"arabic": "سيلونا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SELWA",
+"arabic": "سيلوا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SHIVRAJPUR",
+"arabic": "شيئراجثثور"
+},
+{
+"jamiat": "DOHAD",
 "jamaat": "SHUJAI BAUG (DOHAD)",
 "arabic": "شجاعي محلة (دوحد)"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SHURWA",
+"arabic": "شوروا"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SODI",
+"arabic": "سودي"
+},
+{
+"jamiat": "DOHAD",
+"jamaat": "SUKHSAR",
+"arabic": "سكهسر"
 },
 {
 "jamiat": "DOHAD",
@@ -573,43 +1708,33 @@
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "AMBA",
-"arabic": "اْمبا"
+"jamaat": "THANDLA ROAD",
+"arabic": "تهاندلا رودٌ"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "DEENGARHBARIA",
-"arabic": "دينككرٌهـ باريا"
+"jamaat": "UDAIGARH KANAS",
+"arabic": "اديككرٌهـ كناس"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "DUNGRA",
-"arabic": "دونككرا"
+"jamaat": "VAAROTH",
+"arabic": "واروتهـ"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "FATEHPURA",
-"arabic": "فتح ثثورا"
+"jamaat": "VARJHAR",
+"arabic": "ورجهر"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "JHABWA",
-"arabic": "جهابوا"
+"jamaat": "VIRPUR",
+"arabic": "Virpur"
 },
 {
 "jamiat": "DOHAD",
-"jamaat": "JOBAT",
-"arabic": "جوبت"
-},
-{
-"jamiat": "DOHAD",
-"jamaat": "RANAPUR",
-"arabic": "راناثثور"
-},
-{
-"jamiat": "DOHAD",
-"jamaat": "SANJELI",
-"arabic": "سنجيلي"
+"jamaat": "WAGHJIPUR",
+"arabic": "واككهجي ثثور"
 },
 {
 "jamiat": "EAST AFRICA",
@@ -623,8 +1748,48 @@
 },
 {
 "jamiat": "EAST AFRICA",
+"jamaat": "BOTSWANA",
+"arabic": "Botswana"
+},
+{
+"jamiat": "EAST AFRICA",
 "jamaat": "DARESSALAAM",
 "arabic": "دارالسلام"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "DURBAN",
+"arabic": "دربن (ساؤتهـ افريقة)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "ELDORET",
+"arabic": "ايلدوريضض"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "ENTEBEE",
+"arabic": "اينضضيبسس"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "GABORONE (BOSTSWANA)",
+"arabic": "ككيبرون (بوتسوانا)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "IRINGA",
+"arabic": "ارينككا"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "JIMMA",
+"arabic": "جما"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "JOHANNESBURG (SOUTH AFRICA)",
+"arabic": "جوهانيسبركك (ساؤتهـ افريقة)"
 },
 {
 "jamiat": "EAST AFRICA",
@@ -633,8 +1798,58 @@
 },
 {
 "jamiat": "EAST AFRICA",
+"jamaat": "KINSHASHA, CONGO",
+"arabic": "كنشاشا (كونككو)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "KISUMU",
+"arabic": "كيسومو"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "KITUI",
+"arabic": "كيتوئي"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "KOROGWE",
+"arabic": "كوروككوسس"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "LAGOS (NIGERIA)",
+"arabic": "لاككوس (نائيجيريا)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "LAMU",
+"arabic": "لامو"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "LUBUMBASHI, CONGO",
+"arabic": "لوبومباشي (كونككو)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "LUSAKA (ZAMBIA)",
+"arabic": "لوساكا (زامبيا)"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "LUWERU",
+"arabic": "لويرو"
+},
+{
+"jamiat": "EAST AFRICA",
 "jamaat": "MALINDI",
 "arabic": "ملندي"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "MARIAKANI",
+"arabic": "مارياكاني"
 },
 {
 "jamiat": "EAST AFRICA",
@@ -648,6 +1863,11 @@
 },
 {
 "jamiat": "EAST AFRICA",
+"jamaat": "MOSHI",
+"arabic": "موشي"
+},
+{
+"jamiat": "EAST AFRICA",
 "jamaat": "MUWANZA",
 "arabic": "موانزا"
 },
@@ -658,8 +1878,23 @@
 },
 {
 "jamiat": "EAST AFRICA",
+"jamaat": "NAIROBI JAMEA",
+"arabic": "الجامعة السيفية (نيروبي)"
+},
+{
+"jamiat": "EAST AFRICA",
 "jamaat": "NAKURU",
 "arabic": "نكورو"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "NAMPULA (MOZAMBIQUE)",
+"arabic": "نامثثولا"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "RABAI",
+"arabic": "ربائي"
 },
 {
 "jamiat": "EAST AFRICA",
@@ -669,7 +1904,12 @@
 {
 "jamiat": "EAST AFRICA",
 "jamaat": "TANGA",
-"arabic": "ضضانككا"
+"arabic": "تانككه"
+},
+{
+"jamiat": "EAST AFRICA",
+"jamaat": "WELKOM ( SOUTH AFRICA )",
+"arabic": "ويلكم (ساؤتهـ افريقة)"
 },
 {
 "jamiat": "EAST AFRICA",
@@ -677,14 +1917,14 @@
 "arabic": "زنجبار"
 },
 {
-"jamiat": "EAST AFRICA",
-"jamaat": "KINSHASHA, CONGO",
-"arabic": "كنشاشا (كونككو)"
+"jamiat": "FAR EAST",
+"jamaat": "ADELAIDE",
+"arabic": "ايديليد"
 },
 {
-"jamiat": "EAST AFRICA",
-"jamaat": "MOSHI",
-"arabic": "موشي"
+"jamiat": "FAR EAST",
+"jamaat": "ALORSTAR",
+"arabic": "الورستار"
 },
 {
 "jamiat": "FAR EAST",
@@ -693,8 +1933,33 @@
 },
 {
 "jamiat": "FAR EAST",
+"jamaat": "BANDARAWELA",
+"arabic": "بندرويلا"
+},
+{
+"jamiat": "FAR EAST",
 "jamaat": "BANGKOK",
 "arabic": "بينكك كوك"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "BRISBANE",
+"arabic": "بريسبان"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "Canberra",
+"arabic": "كانبيرا"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "CHENG MAI",
+"arabic": "ححينككمائي"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "CHIBA (JAPAN)",
+"arabic": "ححيبا"
 },
 {
 "jamiat": "FAR EAST",
@@ -708,13 +1973,18 @@
 },
 {
 "jamiat": "FAR EAST",
+"jamaat": "DACCA",
+"arabic": "دهاكا"
+},
+{
+"jamiat": "FAR EAST",
 "jamaat": "DENPASAR BALI",
 "arabic": "دينثثسار"
 },
 {
 "jamiat": "FAR EAST",
-"jamaat": "DHAKA",
-"arabic": "دهاكا"
+"jamaat": "Guangzhau",
+"arabic": "ككوانككزو"
 },
 {
 "jamiat": "FAR EAST",
@@ -723,8 +1993,33 @@
 },
 {
 "jamiat": "FAR EAST",
+"jamaat": "JAFFNA",
+"arabic": "جافنا"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "JAKARTA",
+"arabic": "جكارتا"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "JOHOR BAHRU",
+"arabic": "جوهر بهرو"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "KHULNA",
+"arabic": "كهلنا"
+},
+{
+"jamiat": "FAR EAST",
 "jamaat": "KLANG",
 "arabic": "كلانگ"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "KOBE",
+"arabic": "جاثثان"
 },
 {
 "jamiat": "FAR EAST",
@@ -733,8 +2028,68 @@
 },
 {
 "jamiat": "FAR EAST",
+"jamaat": "KUALA PILAH",
+"arabic": "كوالا ثثلاه"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "MAKASAR",
+"arabic": "مكاسر"
+},
+{
+"jamiat": "FAR EAST",
 "jamaat": "MELBOURNE",
 "arabic": "ملبورن"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "OSAKA",
+"arabic": "OSAKA"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PAHANG",
+"arabic": "ثثظظانكك"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PALU",
+"arabic": "ثثالو"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PENANG",
+"arabic": "ثثينانكك"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PERTH",
+"arabic": "ثثرتهـ"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PETCHBURI",
+"arabic": "Petchburi"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PHETBURI",
+"arabic": "ثثهتبوري"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "PONTINAK",
+"arabic": "ثثونتياناك"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "RANGOON",
+"arabic": "رنگون"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "SAKURA (NAGOYA) - JAPAN",
+"arabic": "ناككويا (جاثثان)"
 },
 {
 "jamiat": "FAR EAST",
@@ -743,18 +2098,48 @@
 },
 {
 "jamiat": "FAR EAST",
+"jamaat": "SUNGAI PETANI",
+"arabic": "سوككائي ثثيتاني"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "SURBAYA",
+"arabic": "سوربايا"
+},
+{
+"jamiat": "FAR EAST",
 "jamaat": "SYDNEY",
 "arabic": "سيدني"
 },
 {
 "jamiat": "FAR EAST",
-"jamaat": "BANDARAWELA",
-"arabic": "بنداراويلا"
+"jamaat": "TOKYO",
+"arabic": "توكيو"
 },
 {
 "jamiat": "FAR EAST",
-"jamaat": "JAFFNA",
-"arabic": "جافنا"
+"jamaat": "XIAMEN",
+"arabic": "زايامين"
+},
+{
+"jamiat": "FAR EAST",
+"jamaat": "YIWU (CHINA)",
+"arabic": "ييوو"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "AMBANJA",
+"arabic": "امبانجا"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "AMBILOBE",
+"arabic": "اْمبي لوبي"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "ANJOUAN",
+"arabic": "اْنجوا"
 },
 {
 "jamiat": "INDIAN OCEAN",
@@ -768,8 +2153,28 @@
 },
 {
 "jamiat": "INDIAN OCEAN",
+"jamaat": "IHOSY",
+"arabic": "اهوسي"
+},
+{
+"jamiat": "INDIAN OCEAN",
 "jamaat": "MAJUNGA",
 "arabic": "مجونگا"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "MARUNCHET",
+"arabic": "مارونـححيضض"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "MARVAI",
+"arabic": "MARVAI"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "MAURITIUS",
+"arabic": "موريشيس"
 },
 {
 "jamiat": "INDIAN OCEAN",
@@ -778,13 +2183,43 @@
 },
 {
 "jamiat": "INDIAN OCEAN",
+"jamaat": "METRAN",
+"arabic": "ميضضران"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "MORONDAVA",
+"arabic": "مورونداوا"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "MORONI",
+"arabic": "موروني"
+},
+{
+"jamiat": "INDIAN OCEAN",
 "jamaat": "NOSSIBE",
 "arabic": "نوصيبسس"
 },
 {
 "jamiat": "INDIAN OCEAN",
+"jamaat": "ONJWA",
+"arabic": "Onjwa"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "PORT BERGER",
+"arabic": "PORT BERGER"
+},
+{
+"jamiat": "INDIAN OCEAN",
 "jamaat": "REUNION",
 "arabic": "ري يونين"
+},
+{
+"jamiat": "INDIAN OCEAN",
+"jamaat": "SAMBAVA",
+"arabic": "سمباوا"
 },
 {
 "jamiat": "INDIAN OCEAN",
@@ -803,28 +2238,8 @@
 },
 {
 "jamiat": "INDIAN OCEAN",
-"jamaat": "AMBANJA",
-"arabic": "امبانجا"
-},
-{
-"jamiat": "INDIAN OCEAN",
-"jamaat": "AMBILOBE",
-"arabic": "اْمبي لوبي"
-},
-{
-"jamiat": "INDIAN OCEAN",
-"jamaat": "MAURITIUS",
-"arabic": "موريشيس"
-},
-{
-"jamiat": "INDIAN OCEAN",
-"jamaat": "MORONI",
-"arabic": "موروني"
-},
-{
-"jamiat": "INDIAN OCEAN",
-"jamaat": "SAMBAVA",
-"arabic": "سمباوا"
+"jamaat": "VOHEMAR",
+"arabic": "ووهيمار"
 },
 {
 "jamiat": "INDORE",
@@ -833,13 +2248,38 @@
 },
 {
 "jamiat": "INDORE",
-"jamaat": "AMMAR NAGAR (INDORE)",
-"arabic": "عمار نككر (اندور)"
+"jamaat": "AMMAR NAGAR (NOORANI NAGAR)",
+"arabic": "عمار نككر (اندورنوراني نككر)"
 },
 {
 "jamiat": "INDORE",
 "jamaat": "BURHANI MOHALLA (INDORE)",
-"arabic": "برهاني محلة اندور"
+"arabic": "برهاني محلة (اندور)"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "BADRI MOHALLA (INDORE)",
+"arabic": "بدري محلة (اندور)"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "BAGLI",
+"arabic": "باككلي"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "BETMA",
+"arabic": "بيطمه"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "DEPALPUR",
+"arabic": "ديثثالثثور"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "GOJRI",
+"arabic": "ككوجري"
 },
 {
 "jamiat": "INDORE",
@@ -858,6 +2298,11 @@
 },
 {
 "jamiat": "INDORE",
+"jamaat": "HATPIPLIYA",
+"arabic": "هاتثثيثثليا"
+},
+{
+"jamiat": "INDORE",
 "jamaat": "HUSAINI MOHALLA (INDORE)",
 "arabic": "حسيني محلة(اندور)"
 },
@@ -868,6 +2313,21 @@
 },
 {
 "jamiat": "INDORE",
+"jamaat": "KAMLAPUR",
+"arabic": "كملاثثور"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "KUMPEEL",
+"arabic": "كمثثيل"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "MANPUR",
+"arabic": "مانثثور"
+},
+{
+"jamiat": "INDORE",
 "jamaat": "MASAKIN SAIFIYAH (INDORE)",
 "arabic": "مساكن سيفية (اندور)"
 },
@@ -875,6 +2335,11 @@
 "jamiat": "INDORE",
 "jamaat": "MHOW CAMP",
 "arabic": "مهو كيمپ"
+},
+{
+"jamiat": "INDORE",
+"jamaat": "MUFADDAL NAGAR (INDORE)",
+"arabic": "مفضل نككر (اندور)"
 },
 {
 "jamiat": "INDORE",
@@ -893,6 +2358,11 @@
 },
 {
 "jamiat": "INDORE",
+"jamaat": "SAVER",
+"arabic": "SAVER"
+},
+{
+"jamiat": "INDORE",
 "jamaat": "SIYAGANJ (INDORE)",
 "arabic": "سياگنج (اندور)"
 },
@@ -902,19 +2372,14 @@
 "arabic": "وجيظظي محلة (اندور)"
 },
 {
-"jamiat": "INDORE",
-"jamaat": "BADRI MOHALLA (INDORE)",
-"arabic": "بدري محلة (اندور)"
+"jamiat": "JAMNAGAR",
+"jamaat": "ANJAR",
+"arabic": "​انجار"
 },
 {
-"jamiat": "INDORE",
-"jamaat": "BETMA",
-"arabic": "بيطمه"
-},
-{
-"jamiat": "INDORE",
-"jamaat": "MUFADDAL NAGAR (INDORE)",
-"arabic": "مفضل نككر (اندور)"
+"jamiat": "JAMNAGAR",
+"jamaat": "BHANWAD",
+"arabic": "بهانواد"
 },
 {
 "jamiat": "JAMNAGAR",
@@ -923,43 +2388,23 @@
 },
 {
 "jamiat": "JAMNAGAR",
+"jamaat": "DEDAN",
+"arabic": "ديدان"
+},
+{
+"jamiat": "JAMNAGAR",
 "jamaat": "DHORAJI",
 "arabic": "دهوراجي"
 },
 {
 "jamiat": "JAMNAGAR",
-"jamaat": "JAMNAGAR",
-"arabic": "جامنگر"
+"jamaat": "DHROL",
+"arabic": "دهرول"
 },
 {
 "jamiat": "JAMNAGAR",
-"jamaat": "KALAWAD",
-"arabic": "كالاوار"
-},
-{
-"jamiat": "JAMNAGAR",
-"jamaat": "KUTCH MANDVI",
-"arabic": "كححهـ ماندوي"
-},
-{
-"jamiat": "JAMNAGAR",
-"jamaat": "MUNDRA",
-"arabic": "موندرا"
-},
-{
-"jamiat": "JAMNAGAR",
-"jamaat": "PORBUNDAR",
-"arabic": "پوربندر"
-},
-{
-"jamiat": "JAMNAGAR",
-"jamaat": "TAHERI MOHALLA (JAMNAGAR)",
-"arabic": "طاهري محلة (جامنگر)"
-},
-{
-"jamiat": "JAMNAGAR",
-"jamaat": "ZAKAVI COLONY (JAMNAGAR)",
-"arabic": "زكوي كولوني (جامنككر)"
+"jamaat": "DUNGAR",
+"arabic": "دونككر"
 },
 {
 "jamiat": "JAMNAGAR",
@@ -968,13 +2413,78 @@
 },
 {
 "jamiat": "JAMNAGAR",
+"jamaat": "JAMNAGAR",
+"arabic": "جامنگر"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "JODIA",
+"arabic": "جوريا"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "KALAWAD",
+"arabic": "كالاوار"
+},
+{
+"jamiat": "JAMNAGAR",
 "jamaat": "KHAMBALIA",
 "arabic": "كهمباليا"
 },
 {
 "jamiat": "JAMNAGAR",
+"jamaat": "KUTCH MANDVI",
+"arabic": "كححهـ ماندوي"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "KUTYANA",
+"arabic": "كتيانـه"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "MUNDRA",
+"arabic": "موندرا"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "NALYA",
+"arabic": "نليا"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "PALIYAD",
+"arabic": "Paliyad"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "PORBUNDAR",
+"arabic": "پوربندر"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "SALAYA",
+"arabic": "Salaya"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "SARASIYA",
+"arabic": "سرسيا"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "TAHERI MOHALLA (JAMNAGAR)",
+"arabic": "طاهري محلة (جامنگر)"
+},
+{
+"jamiat": "JAMNAGAR",
 "jamaat": "UPLETA",
-"arabic": "اُثثليضضا"
+"arabic": "اُثثليتا"
+},
+{
+"jamiat": "JAMNAGAR",
+"jamaat": "ZAKAVI COLONY (JAMNAGAR)",
+"arabic": "زكوي كولوني (جامنككر)"
 },
 {
 "jamiat": "KHALEEJ",
@@ -993,6 +2503,11 @@
 },
 {
 "jamiat": "KHALEEJ",
+"jamaat": "ALAIN",
+"arabic": "العين"
+},
+{
+"jamiat": "KHALEEJ",
 "jamaat": "BAHRAIN",
 "arabic": "بحرين"
 },
@@ -1003,8 +2518,23 @@
 },
 {
 "jamiat": "KHALEEJ",
+"jamaat": "DAMMAM",
+"arabic": "دمام"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "DOHA",
+"arabic": "دوحا"
+},
+{
+"jamiat": "KHALEEJ",
 "jamaat": "DUBAI",
 "arabic": "دبي"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "FUJAIRA",
+"arabic": "فجيرة"
 },
 {
 "jamiat": "KHALEEJ",
@@ -1013,13 +2543,38 @@
 },
 {
 "jamiat": "KHALEEJ",
+"jamaat": "ISTANBUL",
+"arabic": "اسطنبول"
+},
+{
+"jamiat": "KHALEEJ",
 "jamaat": "JAMALI + ZAINEE MOHALLA (DUBAI)",
 "arabic": "جمالي زيني محلة - دبي"
 },
 {
 "jamiat": "KHALEEJ",
+"jamaat": "JEDDAH",
+"arabic": "جده"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "JUBAIL",
+"arabic": "جبيل"
+},
+{
+"jamiat": "KHALEEJ",
 "jamaat": "KARBALA MOALLA",
 "arabic": "كربلاء المعلى"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "MADINA",
+"arabic": "مدينة منورة"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "MAKKAH MUKARRAMA",
+"arabic": "مكةالمكرمة"
 },
 {
 "jamiat": "KHALEEJ",
@@ -1033,63 +2588,93 @@
 },
 {
 "jamiat": "KHALEEJ",
-"jamaat": "SAIFEE + TAHERI MOHALLA (DUBAI)",
-"arabic": "سيفي ، طاهري محلة - دبي"
+"jamaat": "RASULKHAIMA",
+"arabic": "رأس الخيمة"
 },
 {
 "jamiat": "KHALEEJ",
-"jamaat": "SHAREQA",
+"jamaat": "RIYADH",
+"arabic": "رياض"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "SAIFEE + TAHERI MOHALLA (DUBAI)",
+"arabic": "سيفي محلة - دبي"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "SALALA",
+"arabic": "سلالة"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "SHARJAH",
 "arabic": "شارقة"
 },
 {
-"jamiat": "KUWAIT",
-"jamaat": "BADRI MOHALLA (KUWAIT)",
-"arabic": "بدري محلة كويت"
+"jamiat": "KHALEEJ",
+"jamaat": "SOHAR",
+"arabic": "سوهار"
+},
+{
+"jamiat": "KHALEEJ",
+"jamaat": "UMM AL QUWAIN",
+"arabic": "أم القيوين"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "BURHANI MOHALLA (FAHAHIL-KUWAIT)",
-"arabic": "برهاني محلة (فحاحيل - كويت)"
-},
-{
-"jamiat": "KUWAIT",
-"jamaat": "EZZY MOHALLA (ABBASIYA - KUWAIT)",
+"jamaat": "ABBASIYA (KUWAIT)",
 "arabic": "عزي محلة - كويضض"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "HAKIMI MOHALLA (HAWALLI-KUWAIT)",
-"arabic": "حكيمي محلة (حولّي - كويت)"
+"jamaat": "ABRAQ KHAITAIN (KUWAIT)",
+"arabic": "سيفي محلة - ابرق خيطان (كويت)"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "HATEMI MOHALLA (JAHRA-KUWAIT)",
-"arabic": "حاتمي محلة (جظظراء - كويت)"
+"jamaat": "FAHAHIL (KUWAIT)",
+"arabic": "فحاحيل (كويت)"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "JAMALI MOHALLA (MIRQAB-KUWAIT)",
-"arabic": "جمالي محلة (مرقاب - كويت)"
+"jamaat": "HAWALLI (KUWAIT)",
+"arabic": "حكيمي محلة – حولّي(كويضض)"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "KUWAIT (MUFADDAL MOHALLA - SALMIYAH)",
-"arabic": "كويت (مفضل محلة - سالمية)"
+"jamaat": "JAHRA (KUWAIT)",
+"arabic": "جهراء"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "MOHAMMEDI MOHALLA (ISTIQLAL-KUWAIT)",
-"arabic": "محمدي محلة (استقلال - كويت)"
+"jamaat": "KHAITAN (KUWAIT)",
+"arabic": "طاهري محلة (كويت)"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "SAIFEE MOHALLA (ABRAQ KHAITAN-KUWAIT)",
-"arabic": "سيفي محلة (ابرق خيطان- كويت)"
+"jamaat": "KUWAIT",
+"arabic": "كويت"
 },
 {
 "jamiat": "KUWAIT",
-"jamaat": "TAHERI MOHALLA (KHAITAN-KUWAIT)",
-"arabic": "طاهري محلة (خيطان - كويت)"
+"jamaat": "MIRQAB - KUWAIT",
+"arabic": "برهاني محلة - كويضض"
+},
+{
+"jamiat": "KUWAIT",
+"jamaat": "MOHAMMEDI MOHALLA (KUWAIT)",
+"arabic": "محمدي محلة (كويت)"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "ALLEPPY",
+"arabic": "الثثائي"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "ANDAMAN NICOBAR",
+"arabic": "andaman nicobar"
 },
 {
 "jamiat": "MADRAS",
@@ -1108,6 +2693,11 @@
 },
 {
 "jamiat": "MADRAS",
+"jamaat": "CANNANORE",
+"arabic": "كانانور"
+},
+{
+"jamiat": "MADRAS",
 "jamaat": "COCHIN",
 "arabic": "كوچين"
 },
@@ -1123,6 +2713,21 @@
 },
 {
 "jamiat": "MADRAS",
+"jamaat": "ERODE",
+"arabic": "ايرود"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "HOSAR",
+"arabic": "هوسر"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "HUBLI",
+"arabic": "هبلي"
+},
+{
+"jamiat": "MADRAS",
 "jamaat": "HUSAINI ALAM (HYDERABAD)",
 "arabic": "حيدراباد حسيني علم"
 },
@@ -1133,53 +2738,28 @@
 },
 {
 "jamiat": "MADRAS",
-"jamaat": "MADRAS",
-"arabic": "مدراس"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "MOHAMMEDI MOH (MADRAS)",
-"arabic": "محمدي محلة - مدراس"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "SAIFEE NAGAR (BANGALORE)",
-"arabic": "سيفي نككر (بينگلور)"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "SECUNDERABAD",
-"arabic": "سكندراباد"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "TAHERI MOHALLA (ADYAR) MADRAS",
-"arabic": "طاهري محلة (اديار)"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "VAJIHI MOHALLA (BANGALORE)",
-"arabic": "وجيظظي محلة (بينككلور)"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "VISHAKHAPATNAM",
-"arabic": "ويشاكهاثثتنم"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "ALLEPPY",
-"arabic": "الثثائي"
-},
-{
-"jamiat": "MADRAS",
-"jamaat": "ERODE",
-"arabic": "ايرود"
+"jamaat": "KAKINADA",
+"arabic": "كاكينادا"
 },
 {
 "jamiat": "MADRAS",
 "jamaat": "KURNOOL",
 "arabic": "كرنول"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "MADRAS",
+"arabic": "مدراس"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "MANGALORE",
+"arabic": "مينككلور"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "MOHAMMEDI MOH (MADRAS)",
+"arabic": "محمدي محلة - مدراس"
 },
 {
 "jamiat": "MADRAS",
@@ -1193,103 +2773,178 @@
 },
 {
 "jamiat": "MADRAS",
+"jamaat": "PORT BLAIR",
+"arabic": "Port Blair"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "QUILON",
+"arabic": "كوئيلون"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "SAIFEE NAGAR (BANGALORE)",
+"arabic": "سيفي نككر (بينگلور)"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "SECUNDERABAD",
+"arabic": "سكندراباد"
+},
+{
+"jamiat": "MADRAS",
 "jamaat": "SELAM",
 "arabic": "سيلم"
 },
 {
-"jamiat": "MAROL",
+"jamiat": "MADRAS",
+"jamaat": "TRICHNAPALLI",
+"arabic": "ترححناثثلي"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "TRIPUR",
+"arabic": "تريثثور"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "TRIVANDRUM",
+"arabic": "تريوندرم"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "VAJIHI MOHALLA (BANGALORE)",
+"arabic": "وجيظظي محلة (بينككلور)"
+},
+{
+"jamiat": "MADRAS",
+"jamaat": "VISHAKHAPATNAM",
+"arabic": "ويشاكهاثثتنم"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "ANDHERI MOGRAPADA",
+"arabic": "اندهيري موككراثثاره"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
 "jamaat": "BANDRA",
 "arabic": "باندره"
 },
 {
-"jamiat": "MAROL",
-"jamaat": "BHAYANDAR-EAST",
-"arabic": "بهائندر ( ايسضض)"
-},
-{
-"jamiat": "MAROL",
+"jamiat": "MAROL (SAIFEE PARK)",
 "jamaat": "BHAYANDAR-WEST",
 "arabic": "بهائندر (ويسضض)"
 },
 {
-"jamiat": "MAROL",
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "BHAYANDER-EAST",
+"arabic": "بهائندر ( ايسضض)"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "BOISAR",
+"arabic": "بوئسر"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
 "jamaat": "BORIVALI",
 "arabic": "بوريولي"
 },
 {
-"jamiat": "MAROL",
-"jamaat": "GOREGAON",
-"arabic": "ككورسس ككاؤطط"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "KANDIVALI",
-"arabic": "كانديولي"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "KHAR",
-"arabic": "كهار"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "MALAD",
-"arabic": "ملاد"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "MAROL",
-"arabic": "مرول"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "MIRA ROAD",
-"arabic": "ميرا رود"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "NALASOPARA",
-"arabic": "نالاسوپارا"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "PALGARH",
-"arabic": "ثثالككهر"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "SANTACRUZ",
-"arabic": "سانتاكروز"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "VASAI GAAM",
-"arabic": "وسائي ككام"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "VASAI ROAD",
-"arabic": "وسائي رود"
-},
-{
-"jamiat": "MAROL",
-"jamaat": "VIRAR",
-"arabic": "ويرار"
-},
-{
-"jamiat": "MAROL",
+"jamiat": "MAROL (SAIFEE PARK)",
 "jamaat": "DHANU ROAD",
 "arabic": "دهانو رود"
 },
 {
-"jamiat": "MAROL",
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "GOREGAON",
+"arabic": "ككورسس ككاؤطط"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "JOGESHWARI",
+"arabic": "جوگيشوري"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "KANDIVALI",
+"arabic": "كانديولي"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "KELWA MAHIM",
+"arabic": "كيلوا ماهم"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "KHAR",
+"arabic": "كهار"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MALAD",
+"arabic": "ملاد"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MALONI COLONY",
+"arabic": "مالوني كولوني – ملاد"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MANOR",
+"arabic": "منور"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MAROL",
+"arabic": "مرول"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MAROL JAMEA",
+"arabic": "Marol Jamea"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "MIRA ROAD",
+"arabic": "ميرا رود"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "NALASOPARA",
+"arabic": "نالاسوپارا"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "PALGARH",
+"arabic": "ثثالككهر"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "SANTACRUZ",
+"arabic": "سانتاكروز"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "VASAI GAAM",
+"arabic": "وسائي ككام"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "VASAI ROAD",
+"arabic": "وسائي رود"
+},
+{
+"jamiat": "MAROL (SAIFEE PARK)",
 "jamaat": "VERSOVA",
 "arabic": "ورسووا"
 },
 {
-"jamiat": "MUMBAI",
-"jamaat": "AL-EZZ (MUMBAI)",
-"arabic": "العز ممبئي"
+"jamiat": "MAROL (SAIFEE PARK)",
+"jamaat": "VIRAR",
+"arabic": "ويرار"
 },
 {
 "jamiat": "MUMBAI",
@@ -1373,8 +3028,13 @@
 },
 {
 "jamiat": "MUMBAI",
-"jamaat": "SAIFEE FATEMI MOHALLA (MUMBAI)",
-"arabic": "سيفي، فاطمي محلة (ممبئي) - غرة المساجد"
+"jamaat": "SAIFEE MOHALLA (MUMBAI)",
+"arabic": "روضة طاهرة – ممبئي"
+},
+{
+"jamiat": "MUMBAI",
+"jamaat": "SAIFEE, FATEMI MOHALLA (MUMBAI)",
+"arabic": "سيفي، فاطمي محلة (ممبئي)"
 },
 {
 "jamiat": "MUMBAI",
@@ -1398,8 +3058,23 @@
 },
 {
 "jamiat": "MUMBRA",
+"jamaat": "ALI BAGH",
+"arabic": "علي باغ"
+},
+{
+"jamiat": "MUMBRA",
 "jamaat": "AMAKIN MOHAMMEDIYAH",
 "arabic": "اماكن محمدية (دٌومبيولي)"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "BADLAPUR",
+"arabic": "بدلاثثور"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "BHANDUP",
+"arabic": "بهاندوثث"
 },
 {
 "jamiat": "MUMBRA",
@@ -1418,6 +3093,16 @@
 },
 {
 "jamiat": "MUMBRA",
+"jamaat": "GHARDI",
+"arabic": "ككهردي"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "KALAMBOLI",
+"arabic": "كالمبولي"
+},
+{
+"jamiat": "MUMBRA",
 "jamaat": "KALYAN",
 "arabic": "كليان"
 },
@@ -1428,43 +3113,18 @@
 },
 {
 "jamiat": "MUMBRA",
-"jamaat": "KHARGHAR",
-"arabic": "كهارككر"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "KURLA",
-"arabic": "كرلا"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "MUMBRA",
-"arabic": "ممبرا"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "PANVEL",
-"arabic": "پنويل"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "THANE",
-"arabic": "تهانه"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "VASHI",
-"arabic": "واشي"
-},
-{
-"jamiat": "MUMBRA",
-"jamaat": "VIKHROLI",
-"arabic": "وكرولي"
-},
-{
-"jamiat": "MUMBRA",
 "jamaat": "KAUSA",
 "arabic": "كـؤسا (ممبرا)"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "KHALAPUR",
+"arabic": "خالاثثور"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "KHARGHAR",
+"arabic": "كهارككر"
 },
 {
 "jamiat": "MUMBRA",
@@ -1473,8 +3133,43 @@
 },
 {
 "jamiat": "MUMBRA",
+"jamaat": "KINHOLI",
+"arabic": "كنهولي"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "KURLA",
+"arabic": "كرلا"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "MATHERAN",
+"arabic": "ماتهيران"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "MOHAMMEDI PARK (KARJAT)",
+"arabic": "محمدي ثثارك (كرجضض)"
+},
+{
+"jamiat": "MUMBRA",
 "jamaat": "MUFADDAL UPLIFTMENT (VASIND)",
 "arabic": "مفضل اثثليفضض مينضض(واسند)"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "MUMBRA",
+"arabic": "ممبرا"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "MURUD JANJIRA",
+"arabic": "مورودٌ جنجيرا"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "NAGOTHANA",
+"arabic": "ناككوتهانه"
 },
 {
 "jamiat": "MUMBRA",
@@ -1483,8 +3178,28 @@
 },
 {
 "jamiat": "MUMBRA",
+"jamaat": "NERUL",
+"arabic": "نيرول"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "PANVEL",
+"arabic": "پنويل"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "PARELI",
+"arabic": "ثثريلي"
+},
+{
+"jamiat": "MUMBRA",
 "jamaat": "PEN",
 "arabic": "ثثين"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "ROHA",
+"arabic": "روحا"
 },
 {
 "jamiat": "MUMBRA",
@@ -1493,8 +3208,33 @@
 },
 {
 "jamiat": "MUMBRA",
+"jamaat": "THANE",
+"arabic": "تهانه"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "URAN",
+"arabic": "اورن"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "VASHI",
+"arabic": "واشي"
+},
+{
+"jamiat": "MUMBRA",
 "jamaat": "VASIND",
 "arabic": "واسند"
+},
+{
+"jamiat": "MUMBRA",
+"jamaat": "VIKHROLI",
+"arabic": "وكرولي"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "ACHALPUR",
+"arabic": "اححلثثور"
 },
 {
 "jamiat": "NAGPUR",
@@ -1503,8 +3243,28 @@
 },
 {
 "jamiat": "NAGPUR",
+"jamaat": "AKOT",
+"arabic": "اْكوت"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "AMBIKAPUR",
+"arabic": "امبيكا ثثور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "AMLA",
+"arabic": "آمله"
+},
+{
+"jamiat": "NAGPUR",
 "jamaat": "AMRAVATI",
 "arabic": "امراؤتي"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "ANUPPUR",
+"arabic": "انوثث ثثور"
 },
 {
 "jamiat": "NAGPUR",
@@ -1513,8 +3273,43 @@
 },
 {
 "jamiat": "NAGPUR",
+"jamaat": "BALAGHAT",
+"arabic": "بالاككهاضض"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BALHARSHA",
+"arabic": "بلهارشاه"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BASIM",
+"arabic": "باسم"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BEKUNDPUR",
+"arabic": "بيكندثثور"
+},
+{
+"jamiat": "NAGPUR",
 "jamaat": "BETUL",
 "arabic": "بيتول"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BHATAPARA",
+"arabic": "بهاضضاثثاره"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BHILAI NAGAR",
+"arabic": "بهيلائي نككر"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "BHINDARA",
+"arabic": "بهندارا"
 },
 {
 "jamiat": "NAGPUR",
@@ -1523,58 +3318,48 @@
 },
 {
 "jamiat": "NAGPUR",
-"jamaat": "CHANDRAPUR",
-"arabic": "ححاندا"
+"jamaat": "BORHAR",
+"arabic": "برهار"
 },
 {
 "jamiat": "NAGPUR",
-"jamaat": "MANINDRAGARH",
-"arabic": "منيندرككرهـ"
+"jamaat": "CHAMPA",
+"arabic": "ححانثثا"
 },
 {
 "jamiat": "NAGPUR",
-"jamaat": "MOHAMMADI MOHALLA (NAGPUR)",
-"arabic": "محمدي محلة (ناككثثور)"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "NAGPUR",
-"arabic": "ناگپور"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "RAIPUR",
-"arabic": "رائثثور"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "RAJNANDGAON",
-"arabic": "راجنندككام"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "SAIFEE MOHALLAH (NAGPUR)",
-"arabic": "سيفي محلة (ناككثثور)"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "SEONI",
-"arabic": "سيؤني"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "WARDHA",
-"arabic": "وردها"
-},
-{
-"jamiat": "NAGPUR",
-"jamaat": "YAVATMAL",
-"arabic": "ايوتمحل"
+"jamaat": "CHANDHWARA",
+"arabic": "ححندهوارا"
 },
 {
 "jamiat": "NAGPUR",
 "jamaat": "CHANDOOR BAZAAR",
 "arabic": "ححاندور بزار"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "CHANDOOR STATION",
+"arabic": "ححاندور اسضضيشن"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "CHANDRAPUR",
+"arabic": "ححاندا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "CHHINDWARA",
+"arabic": "ححهيندواره"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "CHIPARA",
+"arabic": "ححهيثثارا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "DARVA",
+"arabic": "داروا"
 },
 {
 "jamiat": "NAGPUR",
@@ -1588,8 +3373,113 @@
 },
 {
 "jamiat": "NAGPUR",
+"jamaat": "DONGARGAON",
+"arabic": "DONGARGAON"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "DURG",
+"arabic": "دركك"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "GONDIA",
+"arabic": "ككونديا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "HINGINGHAT",
+"arabic": "هنككنككهاضض"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "HINGOLI",
+"arabic": "هنككولي"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "JETHARI",
+"arabic": "جيتهاري"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "KATOL",
+"arabic": "كاتول"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "KHARIA ROAD",
+"arabic": "كهريا رود"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "KORBA",
+"arabic": "كوربا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "KOTMA",
+"arabic": "كوتما"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "MAHASAMUN",
+"arabic": "مها سمون"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "MANINDRAGARH",
+"arabic": "منيندرككرهـ"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "MOHAMMADI MOHALLA (NAGPUR)",
+"arabic": "محمدي محلة (ناككثثور)"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "MULTAI",
+"arabic": "ملتائي"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "MUNGELI",
+"arabic": "مونككيلي"
+},
+{
+"jamiat": "NAGPUR",
 "jamaat": "MURTAZAPUR",
 "arabic": "مرتضى ثثور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "NAGPUR",
+"arabic": "ناگپور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "NANDED",
+"arabic": "نانديد"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "PARATWARA",
+"arabic": "ثثرت وارٌه"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "PATANGAM",
+"arabic": "ثثاتنككام"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "PITHORA",
+"arabic": "ثثيتهورا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "POSAD",
+"arabic": "ثثوسد"
 },
 {
 "jamiat": "NAGPUR",
@@ -1598,8 +3488,48 @@
 },
 {
 "jamiat": "NAGPUR",
+"jamaat": "RAIGARH",
+"arabic": "رائيككرهـ"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "RAIPUR",
+"arabic": "رائثثور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "RAJIM",
+"arabic": "راجم"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "RAJNANDGAON",
+"arabic": "راجنندككام"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "RALEGAON",
+"arabic": "راليككام"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "ROURKELA",
+"arabic": "روركيلا"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "SAIFEE MOHALLAH (NAGPUR)",
+"arabic": "سيفي محلة (ناككثثور)"
+},
+{
+"jamiat": "NAGPUR",
 "jamaat": "SAMBALPUR",
 "arabic": "سنبـهلثثور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "SEONI",
+"arabic": "سيؤني"
 },
 {
 "jamiat": "NAGPUR",
@@ -1608,13 +3538,48 @@
 },
 {
 "jamiat": "NAGPUR",
+"jamaat": "SUNDERGARH",
+"arabic": "-"
+},
+{
+"jamiat": "NAGPUR",
 "jamaat": "TAKHATPUR",
 "arabic": "تختثثور"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "VARORA",
+"arabic": "وروره"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "WARDHA",
+"arabic": "وردها"
+},
+{
+"jamiat": "NAGPUR",
+"jamaat": "YAVATMAL",
+"arabic": "ايوتمحل"
 },
 {
 "jamiat": "NASIK",
 "jamaat": "AURANGABAD",
 "arabic": "اورنگاباد"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "BEAD",
+"arabic": "بيدٌ"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "CHALISGAON",
+"arabic": "ححاليسككام"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "DAHIWELL",
+"arabic": "دهيويل"
 },
 {
 "jamiat": "NASIK",
@@ -1625,6 +3590,56 @@
 "jamiat": "NASIK",
 "jamaat": "DHULIA",
 "arabic": "دهوليا"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "DONDAICHA",
+"arabic": "دوندائيححه"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "DONGAM",
+"arabic": "دونككام"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "GHOTI",
+"arabic": "ككهوتي"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "JALNA",
+"arabic": "جالنا"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "JAMALI PARK (AURANGABAD)",
+"arabic": "جمالي ثثارك (اورنگاباد)"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "JEORAI",
+"arabic": "جيؤرائي"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "KALMOH",
+"arabic": "كلموه"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "KANNAD",
+"arabic": "كنّاد"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "KHETIA",
+"arabic": "كهيتيا"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "KORID",
+"arabic": "كوريد"
 },
 {
 "jamiat": "NASIK",
@@ -1643,8 +3658,18 @@
 },
 {
 "jamiat": "NASIK",
+"jamaat": "NAMPUR",
+"arabic": "نام ثثور"
+},
+{
+"jamiat": "NASIK",
 "jamaat": "NANDURBAR",
 "arabic": "نندربار"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "NARDANA",
+"arabic": "نردانه"
 },
 {
 "jamiat": "NASIK",
@@ -1653,23 +3678,8 @@
 },
 {
 "jamiat": "NASIK",
-"jamaat": "RANALA",
-"arabic": "رناله"
-},
-{
-"jamiat": "NASIK",
-"jamaat": "SHAHADA",
-"arabic": "شاهده"
-},
-{
-"jamiat": "NASIK",
-"jamaat": "DONDAICHA",
-"arabic": "دوندائيححه"
-},
-{
-"jamiat": "NASIK",
-"jamaat": "NAMPUR",
-"arabic": "نام ثثور"
+"jamaat": "NIZAMPUR",
+"arabic": "نظامثثور"
 },
 {
 "jamiat": "NASIK",
@@ -1678,8 +3688,73 @@
 },
 {
 "jamiat": "NASIK",
+"jamaat": "PARBHANI",
+"arabic": "ثثربهاني"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "PARKASHA",
+"arabic": "ثثركاشا"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "PETHAN",
+"arabic": "ثثيضضهن"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "PIMPALNER",
+"arabic": "ثثمثثلنير"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "RAKESHBHAVAN",
+"arabic": "راكيشبهون"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "RANALA",
+"arabic": "رناله"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SAAMODA",
+"arabic": "ساموده"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SAKRI",
+"arabic": "ساكري"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SANDKHERA",
+"arabic": "سند كهيرا"
+},
+{
+"jamiat": "NASIK",
 "jamaat": "SANGAMNER",
 "arabic": "سنككمنير"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SANNER",
+"arabic": "سننير"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SATANA",
+"arabic": "سضضانا"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SHAHADA",
+"arabic": "شاهده"
+},
+{
+"jamiat": "NASIK",
+"jamaat": "SONGIR",
+"arabic": "سونككير"
 },
 {
 "jamiat": "NASIK",
@@ -1687,9 +3762,29 @@
 "arabic": "تلودا"
 },
 {
+"jamiat": "NASIK",
+"jamaat": "YEOLA",
+"arabic": "ايؤله"
+},
+{
+"jamiat": "PAKISTAN",
+"jamaat": "ABOTTABAD",
+"arabic": "ايبطاباد"
+},
+{
 "jamiat": "PAKISTAN",
 "jamaat": "BADRI MOHALLA (HYDERABAD SIND)",
 "arabic": "بدري محلة - حيدراْباد سند"
+},
+{
+"jamiat": "PAKISTAN",
+"jamaat": "FAISALABAD",
+"arabic": "Faisalabad"
+},
+{
+"jamiat": "PAKISTAN",
+"jamaat": "FAISALABAD",
+"arabic": "فيسلا باد"
 },
 {
 "jamiat": "PAKISTAN",
@@ -1710,6 +3805,11 @@
 "jamiat": "PAKISTAN",
 "jamaat": "KARACHI (YUSUFI MOHALLA)",
 "arabic": "كراچي (يوسفي محلة)"
+},
+{
+"jamiat": "PAKISTAN",
+"jamaat": "KARACHI JAMEA",
+"arabic": "Karachi Jamea"
 },
 {
 "jamiat": "PAKISTAN",
@@ -1803,18 +3903,18 @@
 },
 {
 "jamiat": "PAKISTAN",
-"jamaat": "RAWALPINDI",
-"arabic": "راولثثندي"
-},
-{
-"jamiat": "PAKISTAN",
-"jamaat": "ABOTTABAD",
-"arabic": "ايبطاباد"
+"jamaat": "PESHAWAR",
+"arabic": "پيشاور"
 },
 {
 "jamiat": "PAKISTAN",
 "jamaat": "QUETTA",
 "arabic": "كوئطه"
+},
+{
+"jamiat": "PAKISTAN",
+"jamaat": "RAWALPINDI",
+"arabic": "راولثثندي"
 },
 {
 "jamiat": "POONA",
@@ -1823,8 +3923,38 @@
 },
 {
 "jamiat": "POONA",
+"jamaat": "AKLOOJ",
+"arabic": "اكلوج"
+},
+{
+"jamiat": "POONA",
+"jamaat": "BAGALKOT",
+"arabic": "bagalkot"
+},
+{
+"jamiat": "POONA",
 "jamaat": "BARAMATI",
 "arabic": "بارامتي"
+},
+{
+"jamiat": "POONA",
+"jamaat": "BARSI",
+"arabic": "بارسي"
+},
+{
+"jamiat": "POONA",
+"jamaat": "BELGAUM",
+"arabic": "بيلككام"
+},
+{
+"jamiat": "POONA",
+"jamaat": "BHEGWAN",
+"arabic": "بهيككوان"
+},
+{
+"jamiat": "POONA",
+"jamaat": "BIJAPUR",
+"arabic": "بيجاثثور"
 },
 {
 "jamiat": "POONA",
@@ -1835,6 +3965,16 @@
 "jamiat": "POONA",
 "jamaat": "FATEMI MOHALLA (POONA)",
 "arabic": "فاطمي محلة (ثثونه)"
+},
+{
+"jamiat": "POONA",
+"jamaat": "FULTON",
+"arabic": "فلضضن"
+},
+{
+"jamiat": "POONA",
+"jamaat": "GOA",
+"arabic": "ككووا"
 },
 {
 "jamiat": "POONA",
@@ -1858,6 +3998,11 @@
 },
 {
 "jamiat": "POONA",
+"jamaat": "KAMSHET",
+"arabic": "كامشيت"
+},
+{
+"jamiat": "POONA",
 "jamaat": "KASARWADI",
 "arabic": "كاسرواري (ثثونـه)"
 },
@@ -1868,8 +4013,18 @@
 },
 {
 "jamiat": "POONA",
+"jamaat": "KHANDALA",
+"arabic": "كهنداله"
+},
+{
+"jamiat": "POONA",
 "jamaat": "KOLHAPUR",
 "arabic": "كولهاپور"
+},
+{
+"jamiat": "POONA",
+"jamaat": "LONAND",
+"arabic": "لونند"
 },
 {
 "jamiat": "POONA",
@@ -1883,6 +4038,21 @@
 },
 {
 "jamiat": "POONA",
+"jamaat": "PANCHGANI",
+"arabic": "پنچگني"
+},
+{
+"jamiat": "POONA",
+"jamaat": "PANDHARPUR",
+"arabic": "ثثندهرثثور"
+},
+{
+"jamiat": "POONA",
+"jamaat": "PAUNA",
+"arabic": "ثثؤنا"
+},
+{
+"jamiat": "POONA",
 "jamaat": "POONA",
 "arabic": "پونه"
 },
@@ -1893,38 +4063,58 @@
 },
 {
 "jamiat": "POONA",
+"jamaat": "SATARA",
+"arabic": "سضضارا"
+},
+{
+"jamiat": "POONA",
+"jamaat": "SHOLAPUR",
+"arabic": "شولاثثور"
+},
+{
+"jamiat": "POONA",
 "jamaat": "TAIYEBI MOHALLA (POONA)",
 "arabic": "طيبي محلة (پونه)"
 },
 {
 "jamiat": "POONA",
+"jamaat": "TALEGAON",
+"arabic": "تليككام"
+},
+{
+"jamiat": "POONA",
+"jamaat": "VADGAM",
+"arabic": "ودككام"
+},
+{
+"jamiat": "POONA",
 "jamaat": "ZAINI MOHALLA (POONA)",
-"arabic": "زيني محلة ثثونه"
+"arabic": "زيني محلة (پونه)"
 },
 {
-"jamiat": "POONA",
-"jamaat": "AKLOOJ",
-"arabic": "اكلوج"
+"jamiat": "RAJKOT",
+"jamaat": "AAMRAN",
+"arabic": "اْمرن"
 },
 {
-"jamiat": "POONA",
-"jamaat": "BARSI",
-"arabic": "بارسي"
+"jamiat": "RAJKOT",
+"jamaat": "ATKOT",
+"arabic": "ATKOT"
 },
 {
-"jamiat": "POONA",
-"jamaat": "BIJAPUR",
-"arabic": "بيجاثثور"
+"jamiat": "RAJKOT",
+"jamaat": "CHONTILA",
+"arabic": "ححونضضيلا"
 },
 {
-"jamiat": "POONA",
-"jamaat": "GOA",
-"arabic": "ككووا"
+"jamiat": "RAJKOT",
+"jamaat": "CHURA",
+"arabic": "ححورٌا"
 },
 {
-"jamiat": "POONA",
-"jamaat": "PANCHGANI",
-"arabic": "پنچگني"
+"jamiat": "RAJKOT",
+"jamaat": "DHANDHALPUR",
+"arabic": "دهاندهلثثور"
 },
 {
 "jamiat": "RAJKOT",
@@ -1938,8 +4128,23 @@
 },
 {
 "jamiat": "RAJKOT",
+"jamaat": "HALWAD",
+"arabic": "هلود"
+},
+{
+"jamiat": "RAJKOT",
 "jamaat": "HATEMI MOHALLA (RAJKOT)",
 "arabic": "حاتمي محلة (راجكوضض)"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "JASDAN",
+"arabic": "جسدن"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "JETPUR",
+"arabic": "جيضضثثور"
 },
 {
 "jamiat": "RAJKOT",
@@ -1948,8 +4153,48 @@
 },
 {
 "jamiat": "RAJKOT",
+"jamaat": "KAIRASRA",
+"arabic": "كئيراسرا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "KOTRA PITHA",
+"arabic": "كوترا ثثيضضها"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "KOTRA SANGANI",
+"arabic": "كوترا سانككاني"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "KUWARWA",
+"arabic": "كواروا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "LAKHTAR",
+"arabic": "لكهتر"
+},
+{
+"jamiat": "RAJKOT",
 "jamaat": "LIMBDI",
 "arabic": "ليمرٌي"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "MAJEVADI",
+"arabic": "Majevadi"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "MENDARDA",
+"arabic": "ميندردا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "MITODA",
+"arabic": "ميتودا"
 },
 {
 "jamiat": "RAJKOT",
@@ -1958,8 +4203,28 @@
 },
 {
 "jamiat": "RAJKOT",
+"jamaat": "MOTA DADVA",
+"arabic": "موتا دادوا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "MULI",
+"arabic": "مولي"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "PARDHARI",
+"arabic": "ثثردهري"
+},
+{
+"jamiat": "RAJKOT",
 "jamaat": "QUTBI MOHALLAH (RAJKOT)",
 "arabic": "قطبي محلة (راجكوضض)"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "RAJAPARA",
+"arabic": "راجاثثاره"
 },
 {
 "jamiat": "RAJKOT",
@@ -1968,13 +4233,73 @@
 },
 {
 "jamiat": "RAJKOT",
+"jamaat": "SAILA",
+"arabic": "سائيلا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SAPER",
+"arabic": "ساثثير"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SARA",
+"arabic": "Sara"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SARDHAR",
+"arabic": "سردهار"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SHAPUR (GUJ)",
+"arabic": "Shapur (Guj)"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SHIVRAJGARH",
+"arabic": "شيوراج ككرٌهـ"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "SITAPUR",
+"arabic": "Sitapur"
+},
+{
+"jamiat": "RAJKOT",
 "jamaat": "SURENDRANAGAR",
 "arabic": "سريندرنگر"
 },
 {
 "jamiat": "RAJKOT",
+"jamaat": "TANKARA",
+"arabic": "تنكارا"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "THANGAD",
+"arabic": "تهانككدٌهـ"
+},
+{
+"jamiat": "RAJKOT",
 "jamaat": "VAJIHI MOHALLA (RAJKOT)",
 "arabic": "وجيظظي محلة - راجكوضض"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "VANTHLI",
+"arabic": "ونتهلي"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "VERAWAL",
+"arabic": "ويراول"
+},
+{
+"jamiat": "RAJKOT",
+"jamaat": "VICHIYA",
+"arabic": "ويـححهيا"
 },
 {
 "jamiat": "RAJKOT",
@@ -1992,29 +4317,14 @@
 "arabic": "زكوي محلة - راجكوضض"
 },
 {
-"jamiat": "RAJKOT",
-"jamaat": "JASDAN",
-"arabic": "جسدن"
+"jamiat": "RAMPURA",
+"jamaat": "AKLERA",
+"arabic": "اكليرا"
 },
 {
-"jamiat": "RAJKOT",
-"jamaat": "JETPUR",
-"arabic": "جيضضثثور"
-},
-{
-"jamiat": "RAJKOT",
-"jamaat": "LAKHTAR",
-"arabic": "لكهتر"
-},
-{
-"jamiat": "RAJKOT",
-"jamaat": "VERAWAL",
-"arabic": "ويراول"
-},
-{
-"jamiat": "RAJKOT",
-"jamaat": "VICHIYA",
-"arabic": "ويـححهيا"
+"jamiat": "RAMPURA",
+"jamaat": "ANTA",
+"arabic": "انضضا"
 },
 {
 "jamiat": "RAMPURA",
@@ -2028,8 +4338,18 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "BEGU",
+"arabic": "بيككو"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "BHANPURA",
 "arabic": "بهانپوره"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "BHAWANI MANDI",
+"arabic": "بهواني مندي"
 },
 {
 "jamiat": "RAMPURA",
@@ -2043,13 +4363,53 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "CHABRA",
+"arabic": "ححهبرا"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "CHECHAT",
+"arabic": "ححيححت"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "CHHOTI SADRI (SAGHIR)",
 "arabic": "صادري الصغير"
 },
 {
 "jamiat": "RAMPURA",
-"jamaat": "HUSAMI MOHALLA NEEMUCH",
-"arabic": "حسامي محلة نيمحح"
+"jamaat": "CHIPABAROD",
+"arabic": "ححهيثثابارود"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "CHITTORGARH",
+"arabic": "ححتور ككرٌهـ"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "CHOMEHLA",
+"arabic": "ححومحلا"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "DAG",
+"arabic": "دكك"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "GANGDHAR",
+"arabic": "ككنككدهار"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "GAROTH",
+"arabic": "ككروضضهـ"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "HARNODA",
+"arabic": "هرنودا"
 },
 {
 "jamiat": "RAMPURA",
@@ -2058,8 +4418,28 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "JEERAN",
+"arabic": "جيرن"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "JHALAWAR",
+"arabic": "جهالاور"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "JHALRA PATAN",
 "arabic": "جهالرٌا ثثاطن"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "KHANPUR",
+"arabic": "خانثثور"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "KHEDA",
+"arabic": "Kheda"
 },
 {
 "jamiat": "RAMPURA",
@@ -2073,6 +4453,11 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "KUKRESHWAR",
+"arabic": "كوكريشور"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "MANASA",
 "arabic": "مناسا"
 },
@@ -2083,8 +4468,28 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "MANORTHANA",
+"arabic": "منورتهانا"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "NAHARGARH",
+"arabic": "نظظارككرهـ"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "NARAINGARH",
+"arabic": "نارائنككرٌهـ"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "NEEMUCH",
 "arabic": "نيمچ"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "NEEMUCH CITY",
+"arabic": "نيمحح سيضضي"
 },
 {
 "jamiat": "RAMPURA",
@@ -2093,8 +4498,28 @@
 },
 {
 "jamiat": "RAMPURA",
+"jamaat": "PACHPAHAR",
+"arabic": "PACHPAHAR"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "PARDA",
+"arabic": "ثثردا"
+},
+{
+"jamiat": "RAMPURA",
 "jamaat": "PARTABGARH",
 "arabic": "پرتابگرهـ"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "PIPLIYA",
+"arabic": "ثثيثثليا"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "RAMGANJ MANDI",
+"arabic": "رامككنج مندي"
 },
 {
 "jamiat": "RAMPURA",
@@ -2105,6 +4530,31 @@
 "jamiat": "RAMPURA",
 "jamaat": "RATANGARH KHERI",
 "arabic": "رتنگرهـ كهيري"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "RAWALBHATA",
+"arabic": "راوت بهاتا"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "SANJET",
+"arabic": "سنجيت"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "SANKOT",
+"arabic": "سانكوط"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "SARTHAL",
+"arabic": "سارتهل"
+},
+{
+"jamiat": "RAMPURA",
+"jamaat": "SHAMGARH",
+"arabic": "شامككرهـ"
 },
 {
 "jamiat": "RAMPURA",
@@ -2127,39 +4577,24 @@
 "arabic": "سواسره"
 },
 {
-"jamiat": "RAMPURA",
-"jamaat": "ANTA",
-"arabic": "انضضا"
+"jamiat": "SURAT",
+"jamaat": "AHWA",
+"arabic": "اْهوا"
 },
 {
-"jamiat": "RAMPURA",
-"jamaat": "BHAWANI MANDI",
-"arabic": "بهواني مندي"
+"jamiat": "SURAT",
+"jamaat": "AMALSAR",
+"arabic": "املسار"
 },
 {
-"jamiat": "RAMPURA",
-"jamaat": "CHECHAT",
-"arabic": "ححيححت"
+"jamiat": "SURAT",
+"jamaat": "ANAND",
+"arabic": "آنند"
 },
 {
-"jamiat": "RAMPURA",
-"jamaat": "CHITTORGARH",
-"arabic": "ححتور ككرٌهـ"
-},
-{
-"jamiat": "RAMPURA",
-"jamaat": "KHANPUR",
-"arabic": "خانثثور"
-},
-{
-"jamiat": "RAMPURA",
-"jamaat": "PIPLIYA",
-"arabic": "ثثيثثليا"
-},
-{
-"jamiat": "RAMPURA",
-"jamaat": "SHAMGARH",
-"arabic": "شامككرهـ"
+"jamiat": "SURAT",
+"jamaat": "ANKLAV",
+"arabic": "انكلاؤ"
 },
 {
 "jamiat": "SURAT",
@@ -2173,6 +4608,11 @@
 },
 {
 "jamiat": "SURAT",
+"jamaat": "BARDOLI",
+"arabic": "باردولي"
+},
+{
+"jamiat": "SURAT",
 "jamaat": "BARODA",
 "arabic": "بروده"
 },
@@ -2180,6 +4620,16 @@
 "jamiat": "SURAT",
 "jamaat": "BHARUCH",
 "arabic": "بهروچ"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "BHILAD",
+"arabic": "بهيلاد"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "BILIMORA",
+"arabic": "بليموره"
 },
 {
 "jamiat": "SURAT",
@@ -2193,8 +4643,23 @@
 },
 {
 "jamiat": "SURAT",
+"jamaat": "CHIKHLI (KHERGAM)",
+"arabic": "ححيكهلي"
+},
+{
+"jamiat": "SURAT",
 "jamaat": "DAMMAN",
 "arabic": "دمن"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "DANDI(MAISAHEBA)",
+"arabic": "داندي مزار"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "DEVGARH",
+"arabic": "ديؤ ككرٌهـ"
 },
 {
 "jamiat": "SURAT",
@@ -2208,53 +4673,13 @@
 },
 {
 "jamiat": "SURAT",
-"jamaat": "HATEMI MOHALLA (SURAT)",
-"arabic": "سورت حاتمي محلة"
+"jamaat": "GANDEVI",
+"arabic": "ككنديوي"
 },
 {
 "jamiat": "SURAT",
-"jamaat": "NAVSARI",
-"arabic": "نؤساري"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "PARDI",
-"arabic": "ثثاردي"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "SHEHABI MOHALLA (SURAT)",
-"arabic": "شظظابي محلة (سورت)"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "SURAT",
-"arabic": "سورت"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "UDHNA",
-"arabic": "اُدهنا"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "VAJIHI MOHALLAH (SURAT)",
-"arabic": "وجيظظي محلة ( سورت)"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "VALSAD (BALSAR)",
-"arabic": "ولساد"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "VAPI",
-"arabic": "واپي"
-},
-{
-"jamiat": "SURAT",
-"jamaat": "ANAND",
-"arabic": "آنند"
+"jamaat": "JOJ",
+"arabic": "جوج"
 },
 {
 "jamiat": "SURAT",
@@ -2273,13 +4698,108 @@
 },
 {
 "jamiat": "SURAT",
+"jamaat": "NAVSARI",
+"arabic": "نؤساري"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "PADRA ROAD",
+"arabic": "ثثادرارود"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "PARDI",
+"arabic": "ثثاردي"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "PAVI JETPUR",
+"arabic": "ثثاوي جيتثثور"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "SANJAN",
+"arabic": "سنجان"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "SAVLI",
+"arabic": "ساؤلي"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "SHEHABI MOHALLA (SURAT)",
+"arabic": "شظظابي محلة (سورت)"
+},
+{
+"jamiat": "SURAT",
 "jamaat": "SILWASA",
 "arabic": "سلواسا"
 },
 {
 "jamiat": "SURAT",
+"jamaat": "SONGARH",
+"arabic": "سونككرهـ"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "SURAT",
+"arabic": "سورت"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "SURAT JAMEA",
+"arabic": "الجامعة السيفية (سورت)"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "UDHNA",
+"arabic": "اُدهنا"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "UMBERGAON",
+"arabic": "عنبرككام"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "VAJIHI MOHALLAH (SURAT)",
+"arabic": "وجيظظي محلة ( سورت)"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "VALSAD (BALSAR)",
+"arabic": "ولساد"
+},
+{
+"jamiat": "SURAT",
 "jamaat": "VANSDA",
 "arabic": "وانسدا"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "VAPI",
+"arabic": "واپي"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "VIYARA",
+"arabic": "ويارا"
+},
+{
+"jamiat": "SURAT",
+"jamaat": "ZANKHAV",
+"arabic": "زنكهاؤ"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "AJMER",
+"arabic": "اجمير"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "AMET",
+"arabic": "اْميضض"
 },
 {
 "jamiat": "TAHERABAD",
@@ -2293,6 +4813,16 @@
 },
 {
 "jamiat": "TAHERABAD",
+"jamaat": "BAROLIYA",
+"arabic": "باروليا"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "BHAADSURA",
+"arabic": "بهادسورا"
+},
+{
+"jamiat": "TAHERABAD",
 "jamaat": "BHILWARA",
 "arabic": "بهيلواره"
 },
@@ -2303,8 +4833,23 @@
 },
 {
 "jamiat": "TAHERABAD",
+"jamaat": "BHUKIYA",
+"arabic": "بهوكيا"
+},
+{
+"jamiat": "TAHERABAD",
 "jamaat": "BURHANI MOHALLA (UDAIPUR)",
 "arabic": "برهاني نككر (اديثثور)"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "DAROLI",
+"arabic": "دارولي"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "DHARIYAWAD",
+"arabic": "دهرياود"
 },
 {
 "jamiat": "TAHERABAD",
@@ -2318,8 +4863,43 @@
 },
 {
 "jamiat": "TAHERABAD",
+"jamaat": "FATEHNAGAR",
+"arabic": "فتح نككر"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "JAIPUR",
+"arabic": "جيثثور"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "JODHPUR",
+"arabic": "جودهثثور"
+},
+{
+"jamiat": "TAHERABAD",
 "jamaat": "KANKROLI",
 "arabic": "كانكرولي"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "KANORE",
+"arabic": "كانور"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "KAPASAN",
+"arabic": "كثثاسن"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "KHERODA",
+"arabic": "كهيروده"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "MAVLI",
+"arabic": "ماؤلي"
 },
 {
 "jamiat": "TAHERABAD",
@@ -2330,6 +4910,11 @@
 "jamiat": "TAHERABAD",
 "jamaat": "MOHAMMEDIYAH (GALIAKOT)",
 "arabic": "محمدية (ككلياكوضض )"
+},
+{
+"jamiat": "TAHERABAD",
+"jamaat": "MUFADDAL MOHALLA (UDAIPUR)",
+"arabic": "مفضل محلة - اديثثور"
 },
 {
 "jamiat": "TAHERABAD",
@@ -2367,24 +4952,14 @@
 "arabic": "اديپور"
 },
 {
-"jamiat": "TAHERABAD",
-"jamaat": "AJMER",
-"arabic": "اجمير"
+"jamiat": "UJJAIN",
+"jamaat": "AGAR",
+"arabic": "آككر"
 },
 {
-"jamiat": "TAHERABAD",
-"jamaat": "AMET",
-"arabic": "اْميضض"
-},
-{
-"jamiat": "TAHERABAD",
-"jamaat": "FATEHNAGAR",
-"arabic": "فتح نككر"
-},
-{
-"jamiat": "TAHERABAD",
-"jamaat": "MUFADDAL MOHALLA (UDAIPUR)",
-"arabic": "مفضل محلة - اديثثور"
+"jamiat": "UJJAIN",
+"jamaat": "AKODIA",
+"arabic": "آكوديا"
 },
 {
 "jamiat": "UJJAIN",
@@ -2393,8 +4968,43 @@
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "ANGURIA",
+"arabic": "اككوريا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BADNAWAR",
+"arabic": "بدناور"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BAKHATGARH",
+"arabic": "بخت ككرٌهـ"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BALERI",
+"arabic": "بليري"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "BARNAGAR",
 "arabic": "برنگر"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BAROD",
+"arabic": "برود"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BARODIA",
+"arabic": "باروديا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "BHANURASA",
+"arabic": "بهنو راسا"
 },
 {
 "jamiat": "UJJAIN",
@@ -2403,8 +5013,18 @@
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "CHOBARA",
+"arabic": "ححوباره"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "DEWAS",
 "arabic": "ديواس"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "GAUTAMPURA",
+"arabic": "ككوتمثثوره"
 },
 {
 "jamiat": "UJJAIN",
@@ -2428,13 +5048,63 @@
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "KALISINGH",
+"arabic": "كالي سنككهـ"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "KHACHRAUD",
 "arabic": "كهاچرود"
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "MAHEDPUR",
+"arabic": "مهدثثور"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "MAKSI",
+"arabic": "مكسي"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "NAGDA",
+"arabic": "ناككدا"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "NAJMI MOHALLA (RATLAM)",
 "arabic": "نجمي محلة (رتلام)"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "NALKHERA",
+"arabic": "نلكهيرا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "NAMLI",
+"arabic": "ناملي"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "PACHOR",
+"arabic": "ثثححور"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "PIPALRAWAN",
+"arabic": "ثثيثثلراون"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "PIPLODA",
+"arabic": "ثثيثثلودٌا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "RAOTI",
+"arabic": "راؤتي"
 },
 {
 "jamiat": "UJJAIN",
@@ -2463,28 +5133,8 @@
 },
 {
 "jamiat": "UJJAIN",
-"jamaat": "TAIYEBI MOHALLA (UJJAIN)",
-"arabic": "طيبي محلة (اُجين)"
-},
-{
-"jamiat": "UJJAIN",
-"jamaat": "UJJAIN",
-"arabic": "اُجين"
-},
-{
-"jamiat": "UJJAIN",
-"jamaat": "BADNAWAR",
-"arabic": "بدناور"
-},
-{
-"jamiat": "UJJAIN",
-"jamaat": "GAUTAMPURA",
-"arabic": "ككوتمثثوره"
-},
-{
-"jamiat": "UJJAIN",
-"jamaat": "NALKHERA",
-"arabic": "نلكهيرا"
+"jamaat": "SHIVGARH",
+"arabic": "شيؤ ككرٌهـ"
 },
 {
 "jamiat": "UJJAIN",
@@ -2493,13 +5143,73 @@
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "SONKUTCH",
+"arabic": "سونكححهـ"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "SUKHERA",
+"arabic": "سوكهيرا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "SUSNER",
+"arabic": "سُسنير"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "TAAL",
 "arabic": "تال"
 },
 {
 "jamiat": "UJJAIN",
+"jamaat": "TAIYEBI MOHALLA (UJJAIN)",
+"arabic": "طيبي محلة (اُجين)"
+},
+{
+"jamiat": "UJJAIN",
 "jamaat": "TARANA",
 "arabic": "ترانا"
+},
+{
+"jamiat": "UJJAIN",
+"jamaat": "UJJAIN",
+"arabic": "اُجين"
+},
+{
+"jamiat": "UK",
+"jamaat": "ABERDEEN",
+"arabic": "Aberdeen"
+},
+{
+"jamiat": "UK",
+"jamaat": "AMSTERDAM",
+"arabic": "Amsterdam"
+},
+{
+"jamiat": "UK",
+"jamaat": "ANGERS",
+"arabic": "انككرز"
+},
+{
+"jamiat": "UK",
+"jamaat": "ANTWERP",
+"arabic": "انتورثث"
+},
+{
+"jamiat": "UK",
+"jamaat": "ANTWERPEN",
+"arabic": "Antwerpen"
+},
+{
+"jamiat": "UK",
+"jamaat": "BELGIUM",
+"arabic": "Belgium"
+},
+{
+"jamiat": "UK",
+"jamaat": "BERLIN",
+"arabic": "Berlin"
 },
 {
 "jamiat": "UK",
@@ -2508,8 +5218,28 @@
 },
 {
 "jamiat": "UK",
+"jamaat": "BORDEAUX",
+"arabic": "Bordeaux"
+},
+{
+"jamiat": "UK",
 "jamaat": "BRADFORD",
 "arabic": "بريدفورد"
+},
+{
+"jamiat": "UK",
+"jamaat": "BRUSSEL",
+"arabic": "Brussel"
+},
+{
+"jamiat": "UK",
+"jamaat": "CARDIFF",
+"arabic": "كارديف"
+},
+{
+"jamiat": "UK",
+"jamaat": "COPENHAGEN",
+"arabic": "كوثثين هيككن"
 },
 {
 "jamiat": "UK",
@@ -2518,8 +5248,23 @@
 },
 {
 "jamiat": "UK",
+"jamaat": "DEN HAAG",
+"arabic": "Den Haag"
+},
+{
+"jamiat": "UK",
+"jamaat": "DONCASTER",
+"arabic": "Doncaster"
+},
+{
+"jamiat": "UK",
 "jamaat": "DUBLIN",
 "arabic": "دبلن"
+},
+{
+"jamiat": "UK",
+"jamaat": "DUSSELDORF - COLOGNE",
+"arabic": "Dusseldorf - Cologne"
 },
 {
 "jamiat": "UK",
@@ -2528,8 +5273,43 @@
 },
 {
 "jamiat": "UK",
+"jamaat": "EDINBURGH",
+"arabic": "Edinburgh"
+},
+{
+"jamiat": "UK",
+"jamaat": "EINDHOVEN",
+"arabic": "Eindhoven"
+},
+{
+"jamiat": "UK",
+"jamaat": "FRANKFURT",
+"arabic": "فرينك فورضض"
+},
+{
+"jamiat": "UK",
 "jamaat": "GERMANY",
 "arabic": "جرمني"
+},
+{
+"jamiat": "UK",
+"jamaat": "GLASGOW",
+"arabic": "ككلاسككو"
+},
+{
+"jamiat": "UK",
+"jamaat": "GRENOBLE",
+"arabic": "ككري نوبل"
+},
+{
+"jamiat": "UK",
+"jamaat": "HAMBURG",
+"arabic": "Hamburg"
+},
+{
+"jamiat": "UK",
+"jamaat": "HELSINKI (FINLAND)",
+"arabic": "حيلسيبنكي"
 },
 {
 "jamiat": "UK",
@@ -2538,8 +5318,38 @@
 },
 {
 "jamiat": "UK",
+"jamaat": "HULL",
+"arabic": "Hull"
+},
+{
+"jamiat": "UK",
+"jamaat": "ITALY",
+"arabic": "Italy"
+},
+{
+"jamiat": "UK",
+"jamaat": "JONKOPING",
+"arabic": "جونكوثثينكك"
+},
+{
+"jamiat": "UK",
+"jamaat": "LEEDS",
+"arabic": "Leeds"
+},
+{
+"jamiat": "UK",
 "jamaat": "LEICESTER",
 "arabic": "ليستر"
+},
+{
+"jamiat": "UK",
+"jamaat": "LIMOGES",
+"arabic": "ليموككـز"
+},
+{
+"jamiat": "UK",
+"jamaat": "Lisbon",
+"arabic": "لسبن"
 },
 {
 "jamiat": "UK",
@@ -2548,28 +5358,18 @@
 },
 {
 "jamiat": "UK",
+"jamaat": "LYON",
+"arabic": "ليون"
+},
+{
+"jamiat": "UK",
 "jamaat": "MANCHESTER",
 "arabic": "مانـححسضضر"
 },
 {
 "jamiat": "UK",
-"jamaat": "MILTON KEYNES",
-"arabic": "ملضضن كينز"
-},
-{
-"jamiat": "UK",
-"jamaat": "MONDAL (SWEDEN)",
-"arabic": "موندال"
-},
-{
-"jamiat": "UK",
-"jamaat": "NOTTINGHAM",
-"arabic": "نوتنككهام"
-},
-{
-"jamiat": "UK",
-"jamaat": "PARIS",
-"arabic": "پيرس"
+"jamaat": "MARIESTAD",
+"arabic": "ميريستاد"
 },
 {
 "jamiat": "UK",
@@ -2578,8 +5378,148 @@
 },
 {
 "jamiat": "UK",
-"jamaat": "SCOTLAND",
-"arabic": "اسكويضضليند"
+"jamaat": "MERIGNAC",
+"arabic": "ميريكك نيك"
+},
+{
+"jamiat": "UK",
+"jamaat": "MIDDLEBURG",
+"arabic": "Middleburg"
+},
+{
+"jamiat": "UK",
+"jamaat": "Milton Keynes",
+"arabic": "ميلتن كينز"
+},
+{
+"jamiat": "UK",
+"jamaat": "MONDAL (SWEDEN)",
+"arabic": "موندال"
+},
+{
+"jamiat": "UK",
+"jamaat": "MONTPELLIER",
+"arabic": "Montpellier"
+},
+{
+"jamiat": "UK",
+"jamaat": "MUNICH",
+"arabic": "Munich"
+},
+{
+"jamiat": "UK",
+"jamaat": "NANTES",
+"arabic": "نانتيس"
+},
+{
+"jamiat": "UK",
+"jamaat": "NICE",
+"arabic": "NICE"
+},
+{
+"jamiat": "UK",
+"jamaat": "NIMES",
+"arabic": "Nimes"
+},
+{
+"jamiat": "UK",
+"jamaat": "NOTTINGHAM",
+"arabic": "نوتنككهام"
+},
+{
+"jamiat": "UK",
+"jamaat": "OSLO",
+"arabic": "اوسلو"
+},
+{
+"jamiat": "UK",
+"jamaat": "OSLO NORWAY",
+"arabic": "اوسلو (نوروسس)"
+},
+{
+"jamiat": "UK",
+"jamaat": "PARIS",
+"arabic": "پيرس"
+},
+{
+"jamiat": "UK",
+"jamaat": "PORTUGAL",
+"arabic": "ثثورححوككل"
+},
+{
+"jamiat": "UK",
+"jamaat": "ROTTERDAM",
+"arabic": "روترديم"
+},
+{
+"jamiat": "UK",
+"jamaat": "SAINT ETIENNE",
+"arabic": "Saint Etienne"
+},
+{
+"jamiat": "UK",
+"jamaat": "SHEFFIELD",
+"arabic": "Sheffield"
+},
+{
+"jamiat": "UK",
+"jamaat": "SPAIN",
+"arabic": "سثثين"
+},
+{
+"jamiat": "UK",
+"jamaat": "STRASBOURG",
+"arabic": "ستراسبركك"
+},
+{
+"jamiat": "UK",
+"jamaat": "STUTTGART",
+"arabic": "Stuttgart"
+},
+{
+"jamiat": "UK",
+"jamaat": "SWITZERLAND",
+"arabic": "سويتزرليند"
+},
+{
+"jamiat": "UK",
+"jamaat": "TENERIFE (SPAIN)",
+"arabic": "تينيريف(سثثين)"
+},
+{
+"jamiat": "UK",
+"jamaat": "TILBURG",
+"arabic": "تلبركك"
+},
+{
+"jamiat": "UK",
+"jamaat": "TOULON",
+"arabic": "تولون"
+},
+{
+"jamiat": "UK",
+"jamaat": "TOULOUSE",
+"arabic": "تولوس"
+},
+{
+"jamiat": "UK",
+"jamaat": "UTRECT",
+"arabic": "Utrect"
+},
+{
+"jamiat": "UK",
+"jamaat": "VOORSCHOUTEN",
+"arabic": "Voorschouten"
+},
+{
+"jamiat": "UK",
+"jamaat": "Zurich",
+"arabic": "زورحح"
+},
+{
+"jamiat": "USA",
+"jamaat": "ALBANY, NY",
+"arabic": "الباني"
 },
 {
 "jamiat": "USA",
@@ -2598,6 +5538,11 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "BARRIE",
+"arabic": "بيري"
+},
+{
+"jamiat": "USA",
 "jamaat": "BOSTON, MA",
 "arabic": "بوسضضن"
 },
@@ -2608,8 +5553,18 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "CHARLOTTE, NC",
+"arabic": "شارلوت"
+},
+{
+"jamiat": "USA",
 "jamaat": "CHICAGO, IL",
 "arabic": "شيكاككو"
+},
+{
+"jamiat": "USA",
+"jamaat": "CLEVELAND, OH",
+"arabic": "كليو ليند"
 },
 {
 "jamiat": "USA",
@@ -2618,8 +5573,28 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "COLUMBIA, SC",
+"arabic": "كولمبيا"
+},
+{
+"jamiat": "USA",
+"jamaat": "CONNECTICUT",
+"arabic": "connecticut"
+},
+{
+"jamiat": "USA",
 "jamaat": "DALLAS, TX",
 "arabic": "دلاس"
+},
+{
+"jamiat": "USA",
+"jamaat": "DANVEILLE",
+"arabic": "Danveille"
+},
+{
+"jamiat": "USA",
+"jamaat": "DAYTON",
+"arabic": "ديتون"
 },
 {
 "jamiat": "USA",
@@ -2633,8 +5608,23 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "EL PASO",
+"arabic": "الپاسو"
+},
+{
+"jamiat": "USA",
 "jamaat": "FREMONT",
 "arabic": "فريمونضض (سانفرانسـسكو)"
+},
+{
+"jamiat": "USA",
+"jamaat": "HALIFAX",
+"arabic": "Halifax"
+},
+{
+"jamiat": "USA",
+"jamaat": "HENDERSON, NV",
+"arabic": "Henderson, NV"
 },
 {
 "jamiat": "USA",
@@ -2643,43 +5633,98 @@
 },
 {
 "jamiat": "USA",
-"jamaat": "LOS ANGELES, CA",
+"jamaat": "JERSEY CITY, NJ",
+"arabic": "جرسي سيضضي"
+},
+{
+"jamiat": "USA",
+"jamaat": "KANSAS, KS",
+"arabic": "كانساس مو"
+},
+{
+"jamiat": "USA",
+"jamaat": "KENTUCKY",
+"arabic": "Kentucky"
+},
+{
+"jamiat": "USA",
+"jamaat": "LATHROP, CA",
+"arabic": "Lathrop"
+},
+{
+"jamiat": "USA",
+"jamaat": "LOS ANGELES",
 "arabic": "لوس انجليز"
 },
 {
 "jamiat": "USA",
-"jamaat": "MIAMI, FL",
+"jamaat": "MARKHAM",
+"arabic": "ماركهم (ستو فويل)"
+},
+{
+"jamiat": "USA",
+"jamaat": "MIAMI",
 "arabic": "ميامي"
 },
 {
 "jamiat": "USA",
-"jamaat": "MINNEAPOLIS, MN",
+"jamaat": "MILWAUKEE, WI",
+"arabic": "ميلووكي"
+},
+{
+"jamiat": "USA",
+"jamaat": "MINNEAPOLIS",
 "arabic": "مينياثثولس"
 },
 {
 "jamiat": "USA",
-"jamaat": "MISSISSAUGA, ON",
+"jamaat": "MISSISSAUGA",
 "arabic": "ميسيساككا"
 },
 {
 "jamiat": "USA",
-"jamaat": "NEW JERSEY, NJ",
+"jamaat": "MONTREAL",
+"arabic": "مونضضريال"
+},
+{
+"jamiat": "USA",
+"jamaat": "NASHVILLE, TN",
+"arabic": "ناشفيل تن"
+},
+{
+"jamiat": "USA",
+"jamaat": "NEW JERSEY",
 "arabic": "نيو جرسي"
 },
 {
 "jamiat": "USA",
-"jamaat": "NEW YORK,NY",
+"jamaat": "NEW YORK",
 "arabic": "نيويارك"
 },
 {
 "jamiat": "USA",
-"jamaat": "NORTH CHICAGO, IL",
+"jamaat": "NORTH CHICAGO",
 "arabic": "نورتهـ ويست (شيكاككو)"
 },
 {
 "jamiat": "USA",
-"jamaat": "ORANGE COUNTY, CA",
+"jamaat": "ORANGE COUNTY (CALIFORNIA)",
 "arabic": "اورينج كاؤنتى"
+},
+{
+"jamiat": "USA",
+"jamaat": "ORLANDO",
+"arabic": "اورليندو"
+},
+{
+"jamiat": "USA",
+"jamaat": "OTTAWA",
+"arabic": "اوضضاوا"
+},
+{
+"jamiat": "USA",
+"jamaat": "PHEONIX",
+"arabic": "فينكس"
 },
 {
 "jamiat": "USA",
@@ -2688,8 +5733,28 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "PITTSBURGH",
+"arabic": "ثثيتسبركك"
+},
+{
+"jamiat": "USA",
 "jamaat": "PLANO, TX",
 "arabic": "ثثلانو"
+},
+{
+"jamiat": "USA",
+"jamaat": "POCONOS",
+"arabic": "ثثوكونوس"
+},
+{
+"jamiat": "USA",
+"jamaat": "PORTLAND, OR",
+"arabic": "ثثورضض ليندٌ"
+},
+{
+"jamiat": "USA",
+"jamaat": "RALEIGH, NC",
+"arabic": "رالسس"
 },
 {
 "jamiat": "USA",
@@ -2708,6 +5773,11 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "SAN FRANCISCO DOWNTOWN, CA",
+"arabic": "San Francisco Downtown"
+},
+{
+"jamiat": "USA",
 "jamaat": "SAN JOSE, CA",
 "arabic": "سين هوزسس"
 },
@@ -2718,8 +5788,23 @@
 },
 {
 "jamiat": "USA",
-"jamaat": "SUGAR LAND, TX",
-"arabic": "شوككر ليند (اميريكة)"
+"jamaat": "SOUTH JERSEY, NJ",
+"arabic": "ساؤتهـ جرسي"
+},
+{
+"jamiat": "USA",
+"jamaat": "SPARTANBURG, SC",
+"arabic": "سثثارتنبركك"
+},
+{
+"jamiat": "USA",
+"jamaat": "ST. LOUIS, MO",
+"arabic": "ST. Louis MO"
+},
+{
+"jamiat": "USA",
+"jamaat": "SUDBURY",
+"arabic": "سدبري"
 },
 {
 "jamiat": "USA",
@@ -2728,12 +5813,17 @@
 },
 {
 "jamiat": "USA",
-"jamaat": "TORONTO, ON",
+"jamaat": "TORONTO",
 "arabic": "تورنتو"
 },
 {
 "jamiat": "USA",
-"jamaat": "VANCOVER, BC",
+"jamaat": "TUCSON, AZ",
+"arabic": "توسون"
+},
+{
+"jamiat": "USA",
+"jamaat": "VANCOVER",
 "arabic": "وينكوور"
 },
 {
@@ -2748,33 +5838,18 @@
 },
 {
 "jamiat": "USA",
+"jamaat": "WINDSOR, ON",
+"arabic": "وندسر"
+},
+{
+"jamiat": "USA",
+"jamaat": "WISCONSIN",
+"arabic": "Wisconsin"
+},
+{
+"jamiat": "USA",
 "jamaat": "WOODLAND, TX",
 "arabic": "ودليند"
-},
-{
-"jamiat": "USA",
-"jamaat": "MONTREAL, QC",
-"arabic": "مونضضريال"
-},
-{
-"jamiat": "USA",
-"jamaat": "OTTAWA, ON",
-"arabic": "اوضضاوا"
-},
-{
-"jamiat": "USA",
-"jamaat": "PHEONIX, AZ",
-"arabic": "فينكس"
-},
-{
-"jamiat": "USA",
-"jamaat": "PORTLAND, OR",
-"arabic": "ثثورضض ليندٌ"
-},
-{
-"jamiat": "USA",
-"jamaat": "RALEIGH, NC",
-"arabic": "رالسس"
 },
 {
 "jamiat": "YEMEN",
@@ -2790,6 +5865,11 @@
 "jamiat": "YEMEN",
 "jamaat": "AKAMA TUL KURUF (YEMEN)",
 "arabic": "اكمة الكروف"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "AKAMA TUS SAEEDAH (YEMEN)",
+"arabic": "اكمة السعيدة"
 },
 {
 "jamiat": "YEMEN",
@@ -2813,8 +5893,8 @@
 },
 {
 "jamiat": "YEMEN",
-"jamaat": "AL MAMURAH",
-"arabic": "المعمورة"
+"jamaat": "ِAL ASHA",
+"arabic": "العشة"
 },
 {
 "jamiat": "YEMEN",
@@ -2828,6 +5908,21 @@
 },
 {
 "jamiat": "YEMEN",
+"jamaat": "ATTARAH",
+"arabic": "عتارة"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "BABUS SALAAM",
+"arabic": "المحلة الجمالي باب السلام"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "BAIT UL BARIQAH",
+"arabic": "بيت البريقة"
+},
+{
+"jamiat": "YEMEN",
 "jamaat": "BANI MURRA",
 "arabic": "بني مرة"
 },
@@ -2835,6 +5930,11 @@
 "jamiat": "YEMEN",
 "jamaat": "BANI QIYAR",
 "arabic": "بني قير"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "BANI SAIFEE ULYA",
+"arabic": "بني صيي العليا"
 },
 {
 "jamiat": "YEMEN",
@@ -2848,8 +5948,33 @@
 },
 {
 "jamiat": "YEMEN",
+"jamaat": "BUHAIT",
+"arabic": "بهيت"
+},
+{
+"jamiat": "YEMEN",
 "jamaat": "BURHANI MASJID (SANAA)",
-"arabic": "المسجد البرهاني - صنعاء"
+"arabic": "المسجد البرهاني صنعاء"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "CAIRO (YEMEN)",
+"arabic": "المعزية القاهرة - اليمن"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "DAHAR",
+"arabic": "الدحر"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "DAR BANI AHLAS (YEMEN)",
+"arabic": "دار بني احلس"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "DAR US SHARAF",
+"arabic": "دار الشرف"
 },
 {
 "jamiat": "YEMEN",
@@ -2868,13 +5993,18 @@
 },
 {
 "jamiat": "YEMEN",
+"jamaat": "HOWZAN",
+"arabic": "هوزن"
+},
+{
+"jamiat": "YEMEN",
 "jamaat": "HUDAIDA (YEMEN)",
 "arabic": "الحديدة"
 },
 {
 "jamiat": "YEMEN",
 "jamaat": "HUSAMI MOHALLA - SANAA (YEMEN)",
-"arabic": "محلة الحسامي - صنعاء"
+"arabic": "المحلة الحسامي - صنعاء"
 },
 {
 "jamiat": "YEMEN",
@@ -2889,7 +6019,7 @@
 {
 "jamiat": "YEMEN",
 "jamaat": "IMADI MOHALLA (SANAA)",
-"arabic": "محلة العمادي صنعاء"
+"arabic": "المحلة العمادي صنعاء"
 },
 {
 "jamiat": "YEMEN",
@@ -2903,12 +6033,22 @@
 },
 {
 "jamiat": "YEMEN",
+"jamaat": "KAAHIL",
+"arabic": "كاهل"
+},
+{
+"jamiat": "YEMEN",
 "jamaat": "KHADAR (YEMEN)",
 "arabic": "الخدر"
 },
 {
 "jamiat": "YEMEN",
-"jamaat": "MAGHRABA (YEMEN)",
+"jamaat": "LAHJ - SHAWKAH",
+"arabic": "اللحج، الشوكة،"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "MAGHRABA",
 "arabic": "مغربة بني احلس"
 },
 {
@@ -2939,7 +6079,12 @@
 {
 "jamiat": "YEMEN",
 "jamaat": "NAJMI MOHALLA (SANAA)",
-"arabic": "محلة النجمي-صنعاء"
+"arabic": "المحلة النجمي-صنعاء"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "QIRAYAAT",
+"arabic": "القريات"
 },
 {
 "jamiat": "YEMEN",
@@ -2948,8 +6093,18 @@
 },
 {
 "jamiat": "YEMEN",
+"jamaat": "SARRAH",
+"arabic": "السرة"
+},
+{
+"jamiat": "YEMEN",
 "jamaat": "SAUT (YEMEN)",
 "arabic": "صعوط"
+},
+{
+"jamiat": "YEMEN",
+"jamaat": "SHAARE 45 BAIT ALHAMMASI",
+"arabic": "شارع ٤٥ بيت الهماسي"
 },
 {
 "jamiat": "YEMEN",
@@ -2979,32 +6134,12 @@
 {
 "jamiat": "YEMEN",
 "jamaat": "ZAINI MOHALLA (SANAA)",
-"arabic": "محلة الزيني -صنعاء"
+"arabic": "المحلة الزيني -صنعاء"
 },
 {
 "jamiat": "YEMEN",
 "jamaat": "ZAYYAH",
 "arabic": "الزياح"
-},
-{
-"jamiat": "YEMEN",
-"jamaat": "ASHYAB",
-"arabic": "رجا ، اشيب"
-},
-{
-"jamiat": "YEMEN",
-"jamaat": "CAIRO (YEMEN)",
-"arabic": "المعزية القاهرة - اليمن"
-},
-{
-"jamiat": "YEMEN",
-"jamaat": "DAR BANI AHLAS (YEMEN)",
-"arabic": "دار بني احلس"
-},
-{
-"jamiat": "YEMEN",
-"jamaat": "LAHJ - SHAWKAH",
-"arabic": "اللحج، الشوكة،"
 }
 ]
 }

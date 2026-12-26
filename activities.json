@@ -1,0 +1,430 @@
+{
+"source": "Existing Biweekly Report Excel.xlsx",
+"activities": [
+{
+"name": "General Check up Camp in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما General Check up camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Health awareness for mumineen",
+"category": "medical",
+"template": "امريلي ما Health awareness برنامج organise كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Khabargiri [Buzurgo]",
+"category": "medical",
+"template": "امور الصحة نا ممبرو انسس دٌاكضضرو يه بزرككو ني خبرككيري كيدي،"
+},
+{
+"name": "Ashara ma Mahal us shifa qaim",
+"category": "medical",
+"template": "العشرة المباركة نا درميان سيدني ما محل الشفاء قائم كرواما اْيو، اْ دنو ما ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Badminton Tournament",
+"category": "sports",
+"template": "امريلي ما Badminton Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Bethak testing",
+"category": "medical",
+"template": "امريلي ما حضور اعلى ط ع ني بيضضهك ثثظظلسس تمام مؤمنين مؤمنات نا BMI, BP & RBS test تهيا،"
+},
+{
+"name": "Basketball Tournament",
+"category": "sports",
+"template": "امريلي ما Basketball Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Bone Density Camp in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Bone Density camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Bowling Tournament",
+"category": "sports",
+"template": "امريلي ما Bowling Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Breast Cancer Awareness",
+"category": "medical",
+"template": "امريلي ما Breast Cancer Awareness كرواما اْيو، ككهنا مؤمنات بظظنو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Buzurgo tafreeh",
+"category": "sports",
+"template": "امريلي ما بزرككو تفريح برنامج organise كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Buzurgo tafreeh [Mumenaat Behno]",
+"category": "sports",
+"template": "امريلي ما بزرككو تفريح برنامج organise كرواما اْيو، ككهنا مؤمنات بظظنو شامل تهيا،"
+},
+{
+"name": "Cancer awareness talk",
+"category": "medical",
+"template": "امريلي ما Cancer awareness talk كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Cancer Screening & Awareness",
+"category": "medical",
+"template": "امريلي ما Cancer Screening & Awareness كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Carrom Tournament",
+"category": "sports",
+"template": "امريلي ما Carrom Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Cataract surgeries in Medical camp",
+"category": "medical",
+"template": "امريلي ما ميدٌيكل كيمثث تهيو، جھ ما مؤمنين ني cataract surgeries تهئي ،"
+},
+{
+"name": "CPR/ First Aid session",
+"category": "medical",
+"template": "امريلي ما CPR/ First Aid session كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Cricket Tournament",
+"category": "sports",
+"template": "امريلي ما Cricket Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Cyclothon",
+"category": "sports",
+"template": "امريلي ما cyclothon organise تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Doctor cards distribution [wa iza marizto]",
+"category": "medical",
+"template": "دٌاكضضرو نسس حضور اعلى ط ع نا خط مبارك ما \"واذا مرضت فهو يشفين\" نا جه كاردٌ فضل تهيا يه مع الاكرام اْثثوا ما اْيا"
+},
+{
+"name": "Doctor talk [Farzando]",
+"category": "medical",
+"template": "امريلي ما دٌاكضضر talk تهيو، ككهنا فرزندو حاضر تهئي فائدة حاصل كيدو،"
+},
+{
+"name": "Exercise awareness for Rahat block mumineen",
+"category": "medical",
+"template": "راحة block نا مؤمنين واسطسس exercise متعلق دٌاكضضر talk تهيو،"
+},
+{
+"name": "Farzando Sports Day",
+"category": "sports",
+"template": "امريلي ما sports day تهيو، ككهنا فرزندو شامل تهيا،"
+},
+{
+"name": "Fertility Advisory Video shown",
+"category": "medical",
+"template": "امريلي ما مؤمنات بظظنو نسس Fertility متعلق advisory بتاوا ما اْوي،"
+},
+{
+"name": "Football Tournament",
+"category": "sports",
+"template": "امريلي ما Football Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Health check-up Camp in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Health check-up camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Health Check-up for Ibadullah",
+"category": "medical",
+"template": "امريلي ما Health checkup كرواما اْيو، ككهنا عباد الله يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Health Conference",
+"category": "medical",
+"template": "امريلي ما Health Conference تهيو ، جھ ما عالم نا health sector نا ماهرين حاضر تهيا ،technologies ني ذكر تهئي انسس community health واسطسسsessions بهي تهيا ،"
+},
+{
+"name": "Hifz us Sehhat Form distribution/ taqseem",
+"category": "medical",
+"template": "مؤمنين ما حفظ الصحة قرضا حسنا فارم تقسيم كرواما اْيا،"
+},
+{
+"name": "Huzurala TUS Safar mubarak Medical Camp",
+"category": "medical",
+"template": "حضور اعلى ط ع ني امريلي ني سفر مبارك درميان Multi-specialty camp تهيو، ككهنا مؤمنين مؤمنات يه فائدة ليدو"
+},
+{
+"name": "Influenza vaccination",
+"category": "medical",
+"template": "امريلي ما Influenza vaccination كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Kafaf na mumineen nu Health Check up",
+"category": "medical",
+"template": "محل الشفاء ما كفاف نا مؤمنين نو Health check up كرواما اْيو ، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Khabargiri [Mumineen]",
+"category": "medical",
+"template": "امور الصحة نا ممبرو انسس دٌاكضضرو يه مؤمنين ني خبرككيري كيدي،"
+},
+{
+"name": "Mahal us shifa Consultations",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Consultations كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Mahal us shifa Dental Camp",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Dental Camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Mahal us shifa Eye check up Camp",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Eye check up Camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Mahal us shifa frame [Moula TUS Khat Mubarak]",
+"category": "medical",
+"template": "جه مواضع ما محل الشفاء قائم تهيو، يه مواضع ما مولانا المنعام طع نا خط مبارك ما \"محل الشفاء\" ني frame فضل تهئي،"
+},
+{
+"name": "Mahal us shifa Iftetah/ inauguration",
+"category": "medical",
+"template": "اْقا مولى ط ع ني دعاء مبارك سي امريلي ما محل الشفاء نو افتتاح تهيو،"
+},
+{
+"name": "Mahal us shifa regarding meeting with members",
+"category": "medical",
+"template": "امريلي ما محل الشفاء متعلق امور الصحة نا ممبرو ساتهسس ميٹيكك تهئي،"
+},
+{
+"name": "Mammography camp",
+"category": "medical",
+"template": "امريلي ما Mammography screening Camp كرواما اْيو، ككهنا مؤمنات بظظنو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Medical Camp for Ibadullah",
+"category": "medical",
+"template": "امريلي ما Medical camp كرواما اْيو، ككهنا عباد الله يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Medical Camp in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Medical camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Mental Health awareness",
+"category": "medical",
+"template": "امريلي ما Mental health awareness برنامج organise كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Mental Health awareness [Online Webinar]",
+"category": "medical",
+"template": "Mental health نا عنوان ثثر online webinar كروا ما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Moharamaat awareness",
+"category": "medical",
+"template": "امريلي ما محرمات awareness session كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Moharamaat awareness [Online Ijtema]",
+"category": "medical",
+"template": "امريلي نا مؤمنين واسطسس Online اجتماع تهيو اهما دٌاكضضر يه محرمات نا جه نقصان تهائي ؛ اهني ذكر كيدي،"
+},
+{
+"name": "Multi specialty in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Multi specialty camp كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Mumenaat Behno Health awareness program",
+"category": "medical",
+"template": "امريلي ما مؤمنات بظظنو واسطسس Health awareness متعلق برنامج organise كرواما اْيو، ككهنا مؤمنات بظظنو شامل تهيا،"
+},
+{
+"name": "Mumenaat Behno Sports Day",
+"category": "sports",
+"template": "امريلي ما sports day تهيو، ككهنا مؤمنات بظظنو شامل تهيا،"
+},
+{
+"name": "Mumineen Sports Day",
+"category": "sports",
+"template": "امريلي ما sports day تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Nazafat",
+"category": "cleaning",
+"template": "امريلي ما نظافة نو عمل تهيو،"
+},
+{
+"name": "Nazafat [Masjid Nazafat]",
+"category": "cleaning",
+"template": "امريلي ني مسجد ما نظافة نو عمل تهيو،"
+},
+{
+"name": "Paddle ball Tournament",
+"category": "sports",
+"template": "امريلي ما Paddle ball Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Physical fitness session",
+"category": "sports",
+"template": "امريلي ما Physical fitness session كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Physical fitness session [Mumenaat Behno]",
+"category": "sports",
+"template": "امريلي ما Physical fitness session كرواما اْيو، ككهنا مؤمنات بظظنو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Physiotherapy Awareness",
+"category": "medical",
+"template": "امريلي ما Physiotherapy Awareness تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Physiotherapy Consultation & Treatment",
+"category": "medical",
+"template": "امريلي محل الشفاء ما Physiotherapy Consultation & Treatment كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Physiotherapy session",
+"category": "medical",
+"template": "امريلي ما physiotherapy session كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Physiotherapy session [Mumenaat Behno]",
+"category": "medical",
+"template": "امريلي ما physiotherapy session كرواما اْيو، ككهنا مؤمنات بظظنو شامل تهيا،"
+},
+{
+"name": "Pickleball Tournament",
+"category": "sports",
+"template": "امريلي ما Pickleball Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Pulmonary checkup",
+"category": "medical",
+"template": "امريلي ما Pulmonary checkup كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Raful Mustawa- Child Health Screening Camp",
+"category": "medical",
+"template": "رفع مستوى معيشة المؤمنين نا ايام ما امريلي ما Child Health Screening Camp متعلق برنامج organise كرواما اْيو، ٢٥ فرزندو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Raful Mustawa- Deworming, malnutrition & stubbornness",
+"category": "medical",
+"template": "رفع مستوى معيشة المؤمنين نا ايام ما امريلي ما Deworming, malnutrition انسس ضد متعلق برنامج organise كرواما اْيو، ككهنا فرزندو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Raful Mustawa- Health Check up & Mental health assessment for Farzando",
+"category": "medical",
+"template": "امريلي ما Health Check up انسس Mental health assessment متعلق برنامج organise كرواما اْيو، ككهنا فرزندو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Raful Mustawa- Paediatric consultations",
+"category": "medical",
+"template": "رفع مستوى معيشة المؤمنين نا ايام ما امريلي ما Paediatric consultations كرواما اْيو، ككهنا فرزندو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Swimming competition",
+"category": "sports",
+"template": "امريلي ما Swimming competition organise تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Tafreeh/ Trekking for Mumineen",
+"category": "sports",
+"template": "امريلي ما تفريح برنامج organise كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Testing [BMI/BP/RBS] in Mahal us shifa",
+"category": "medical",
+"template": "امريلي محل الشفاء ما BMI, BP & RBS tests كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Umoor Sehhat initiatives dicussion in mauze",
+"category": "medical",
+"template": "امور الصحة نا متفرق برامج نا رثثورضض نو discussion تهيو،"
+},
+{
+"name": "Umoor Sehhat Members meeting",
+"category": "medical",
+"template": "امور الصحة نا ممبرو ساتهسس ميضضنكك تهئي،"
+},
+{
+"name": "Volleyball Tournament",
+"category": "sports",
+"template": "امريلي ما Volleyball Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Table Tennis",
+"category": "sports",
+"template": "امريلي ما Table Tennis Tournament تهيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Walkathon",
+"category": "sports",
+"template": "مؤمنين واسطے Walkathon organise كرواما اْيو، ككهنا مؤمنين شامل تهيا،"
+},
+{
+"name": "Women’s health awareness",
+"category": "medical",
+"template": "امريلي ما Women’s health awareness كرواما اْيو، ككهنا مؤمنات بظظنو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Women’s health camp",
+"category": "medical",
+"template": "امريلي ما Women’s health camp كرواما اْيو، ككهنا مؤمنات بظظنو يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Shz saab dm Mahal us shifa visit",
+"category": "medical",
+"template": "السيد الاجل شظظزاده حسين بهائيصاحب برهان الدين صاحب دام مجده محل الشفاء ما ثثدهارا انسس اهنو معاينة فرمايو"
+},
+{
+"name": "Health Awareness Online Webinar",
+"category": "medical",
+"template": "طماطاؤ ما Health Awareness ثثر online webinar كروا ما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "World Diabetes Day Test",
+"category": "medical",
+"template": "World Diabetes Day ثثر مؤمنين نا BP، RBS انسس BMI ني جانحح تهئي، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "World Diabetes Day Camp Awareness",
+"category": "medical",
+"template": "World Diabetes Day ثثر مؤمنين واسطسس Medical Camp انسس awareness talk كرواما اْيو، ككهنا مؤمنين يھ فائدة حاصل كيدو،"
+},
+{
+"name": "Multiple sports events",
+"category": "sports",
+"template": "املنیر ما Multiple sports events مرتب کروا ما ایا انے گھنا مومنین شامل تھیا"
+},
+{
+"name": "Urs Raat Documentary & Mahal us shifa",
+"category": "medical",
+"template": "عرس مبارك ني راتسس امور الصحة ني documentary سي مؤمنين يھ فائدة ليدو انسس محل الشفاء قائم كروا ما اْيو"
+},
+{
+"name": "Urs Raat Doctor's appreciation [Documentary]",
+"category": "medical",
+"template": "عرس مبارك ني راتسس دٌاكضضرو، medical professionals، ميدٌيكل students انسس امور الصحة نا خدمة ككزارو نسس تشجيع كروا ما اْوي"
+},
+{
+"name": "Urs Raat Health Awareness [Documentary]",
+"category": "medical",
+"template": "عرس مبارك ني راتسس Health Awareness متعلق talk كروا ما اْيو انسس اهنا سي مؤمنين يھ فائدة ليدو"
+},
+{
+"name": "Turf Inauguration [Sports]",
+"category": "sports",
+"template": "پارسوله ما Playground & Truf نو افتتاح تهيو،"
+},
+{
+"name": "Nail Cutting",
+"category": "medical",
+"template": "السادات الاجلاء الكرام دم ني توجيهات مطابق مدارس ايمانية ما دٌاكضضرو يه ناخون كتروا نا فوائد متعلق ذكرو كيدي انسس اهنا مطابق عمل تهيو"
+}
+]
+}

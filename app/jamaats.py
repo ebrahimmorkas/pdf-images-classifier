@@ -1,6 +1,6 @@
 """Map the Arabic place title read from a row to the official English Jamaat / Jamiat name.
 
-The list lives in jamaats.json (made from 'Arabic Names.xlsx' with tools/import_jamaats.py).
+The list lives in jamaats.json (made from the 'Jamaats' sheet with tools/import_jamaats.py).
 Titles come from PDF text or OCR, so they are noisy: missing dots, ي/پ/ب mixed up,
 brackets misread as 'ا', extra/missing 'محلة'. We compare at two levels:
   soft     - Urdu letters folded to their Arabic base (پ->ب, گ->ك, چ->ج, ٹ->ت ...)

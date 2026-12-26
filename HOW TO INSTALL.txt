@@ -25,6 +25,7 @@ PDF Row Classifier - installation on a new computer
 Settings you may change (open with Notepad, then restart the app):
    config.json    - images_per_row, default_category
    keywords.json  - keywords for Medical / Sports / Cleaning
+   activities.json - list of activities and their description templates
 
 After installation the app works without internet. Nothing is uploaded anywhere -
 all processing happens on this computer.
